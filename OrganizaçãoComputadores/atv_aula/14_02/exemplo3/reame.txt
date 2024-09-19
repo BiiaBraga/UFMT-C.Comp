@@ -1,0 +1,5 @@
+armazenar 4 em x2 e inverter seu operador e botar em x8 (x8 = -4)
+
+OB: para testar se o valor q ficou no registrador deu certo: entra no terminal do ubuntu,
+coloca printf "%x" -4
+e tem q dar o valor do registrador x8.

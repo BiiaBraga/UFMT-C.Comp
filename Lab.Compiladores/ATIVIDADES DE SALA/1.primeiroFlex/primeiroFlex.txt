@@ -1,0 +1,84 @@
+%{
+
+#include <string.h>
+
+#define WS 1
+#define ID 2
+#define NUM_INT 3
+#define NUM_FLOAT 4
+#define INT 5
+#define FLOAT 6
+#define ERROR 7
+
+%}
+
+digit    [0-9]
+letter   [a-zA-Z]
+ws       [ \t]
+new_line [\n]
+num_int {digit}+
+num_float {digit}+\.{digit}+
+identifier {letter}({letter}|{digit})*
+
+
+%%
+
+
+{ws} {
+    return WS;
+}
+
+{new_line} {
+    return WS;
+}
+
+int {
+    printf ("palavra reservada: INT\n"); 
+    return INT;
+}
+
+float {
+    printf ("palavra reservada: FLOAT\n"); 
+    return FLOAT;
+}
+
+{identifier} {
+    printf ("id: %s\n", yytext); 
+    return ID;
+}
+
+{num_int} {
+    printf ("num int: %s\n", yytext); 
+    return NUM_INT;
+}
+
+{num_float} {
+    printf ("num float: %s\n", yytext); 
+    return NUM_FLOAT;
+}
+
+. {
+    printf("ERROR\n");
+    return ERROR;
+}
+
+%%
+
+int yywrap(void) {return 1;}
+
+int main(int argc, char *argv[]) {
+    if (argc == 2) {
+        int token;
+    
+        yyin = fopen(argv[1],"r");
+        do {
+            token = yylex();
+            printf("Token=%d\n", token);
+        } while(token != 0);
+        fclose(yyin);
+        return EXIT_SUCCESS;
+    } else {
+	printf("Informe um arquivo de entrada\n");
+    	return EXIT_FAILURE;
+    }
+}

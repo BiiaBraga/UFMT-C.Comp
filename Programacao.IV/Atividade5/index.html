@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Montanhas</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+        }
+
+        th {
+            background-color: #f2f2f2;
+            text-align: left;
+        }
+
+        td {
+            text-align: left;
+        }
+
+        td.numeric {
+            text-align: right;
+        }
+
+        tr:nth-child(even) {
+            background-color: #e0c3fc;
+        }
+    </style>
+</head>
+<body>
+    <h1>Montanhas</h1>
+    <div id="mountains"></div>
+
+    <script>
+        const MONTANHAS = [
+            { nome: "Kilimanjaro", altura: 5895, local: "Tanzania" },
+            { nome: "Everest", altura: 8848, local: "Nepal" },
+            { nome: "Monte Fuji", altura: 3776, local: "Japan" },
+            { nome: "Vaalserberg", altura: 323, local: "Netherlands" },
+            { nome: "Denali", altura: 6168, local: "USA" },
+            { nome: "Popocatepetl", altura: 5465, local: "Mexico" },
+            { nome: "Mont Blanc", altura: 4808, local: "Italy / France" }
+        ];
+
+        function criarTabela(montanhas) {
+            const container = document.getElementById('mountains');
+            const table = document.createElement('table');
+
+            // Cria a linha de cabeçalho
+            const headerRow = document.createElement('tr');
+            Object.keys(montanhas[0]).forEach(key => {
+                const th = document.createElement('th');
+                th.textContent = key.charAt(0).toUpperCase() + key.slice(1);
+                headerRow.appendChild(th);
+            });
+            table.appendChild(headerRow);
+
+            // Cria as linhas de dados
+            montanhas.forEach(montanha => {
+                const row = document.createElement('tr');
+                Object.values(montanha).forEach(value => {
+                    const cell = document.createElement('td');
+                    cell.textContent = value;
+                    // Alinha à direita se for um número
+                    if (typeof value === 'number') {
+                        cell.classList.add('numeric');
+                    }
+                    row.appendChild(cell);
+                });
+                table.appendChild(row);
+            });
+
+            container.appendChild(table);
+        }
+
+        function adicionarMontanha(nome, altura, local) {
+            const table = document.querySelector('#mountains table');
+            const row = document.createElement('tr');
+            const montanha = { nome, altura, local };
+
+            Object.values(montanha).forEach(value => {
+                const cell = document.createElement('td');
+                cell.textContent = value;
+                if (typeof value === 'number') {
+                    cell.classList.add('numeric');
+                }
+                row.appendChild(cell);
+            });
+
+            table.appendChild(row);
+        }
+
+        criarTabela(MONTANHAS);
+
+        // Exemplo de como adicionar uma nova montanha
+        adicionarMontanha("Aconcagua", 6960, "Argentina");
+    </script>
+</body>
+</html>

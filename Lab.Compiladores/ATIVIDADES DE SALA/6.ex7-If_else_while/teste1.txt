@@ -1,0 +1,20 @@
+var a: int;
+var b: int;
+var c: int;
+{ 
+ read a;
+ read b;
+ if (a > 0) then
+ {
+ 
+    write a;
+ 
+ }   
+ else
+ {
+     write b;
+ 
+ }
+ a  = b;
+ write a;
+}

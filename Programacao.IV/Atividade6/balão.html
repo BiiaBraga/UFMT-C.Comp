@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balão Inflável</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-size: 100px; /* Tamanho inicial do balão */
+        }
+        #reiniciar {
+            margin-top: 20px;
+            font-size: 20px;
+            padding: 10px 20px;
+            cursor: pointer;
+            display: none; /* Escondido até o balão explodir */
+        }
+    </style>
+</head>
+<body>
+    <div id="balao">🎈</div>
+    <button id="reiniciar">Reiniciar Balão</button>
+
+    <script>
+        let balao = document.getElementById("balao");
+        let reiniciarBtn = document.getElementById("reiniciar");
+        let tamanhoAtual = 100; // Tamanho inicial em pixels
+        let maxTamanho = 400; // Tamanho máximo antes de explodir
+
+        function inflar() {
+            if (tamanhoAtual >= maxTamanho) {
+                estourar();
+            } else {
+                tamanhoAtual *= 1.1; // Aumenta o tamanho em 10%
+                balao.style.fontSize = `${tamanhoAtual}px`;
+            }
+        }
+
+        function desinflar() {
+            if (tamanhoAtual > 10) {
+                tamanhoAtual *= 0.9; // Diminui o tamanho em 10%
+                balao.style.fontSize = `${tamanhoAtual}px`;
+            }
+        }
+
+        function estourar() {
+            balao.textContent = "💥"; // Substitui o balão pela explosão
+            document.removeEventListener("keydown", controlarBalao); // Remove o evento
+            reiniciarBtn.style.display = "block"; // Mostra o botão de reiniciar
+        }
+
+        function reiniciar() {
+            tamanhoAtual = 100; // Reseta o tamanho inicial
+            balao.textContent = "🎈"; // Traz o balão de volta
+            balao.style.fontSize = `${tamanhoAtual}px`;
+            document.addEventListener("keydown", controlarBalao); // Reativa o evento de teclado
+            reiniciarBtn.style.display = "none"; // Esconde o botão de reiniciar
+        }
+
+        function controlarBalao(evento) {
+            if (evento.key === "ArrowUp") {
+                inflar();
+            } else if (evento.key === "ArrowDown") {
+                desinflar();
+            }
+            evento.preventDefault(); // Evita que a página role
+        }
+
+        document.addEventListener("keydown", controlarBalao);
+        reiniciarBtn.addEventListener("click", reiniciar); // Adiciona evento ao botão de reiniciar
+    </script>
+</body>
+</html>

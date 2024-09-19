@@ -1,0 +1,43 @@
+/**
+ * @file synt.h
+ * @author Beatriz Braga Silva
+ * RGA: 202111722005
+ *
+ * @brief Modulo do analisado sintatico
+ * @version 0.5
+ * @date 2023-08-23
+ * 
+ */
+
+#ifndef _SYNT_H_
+#define _SYNT_H_
+
+//bibliotecas
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <ctype.h>
+#include "struct_compiler.h"
+#include "lex.h"
+#include "gen.h"
+#include "symbols.h"
+
+/*
+ * Gramatica: 
+ *      program -> declarations  statements
+ *      declarations -> declaration declarations | [vazio]
+ *      declaration -> int id; | float id;
+ *      statement -> [vazio]
+ */
+
+
+// Prototipação
+int program (void);
+int declarations(void);
+int statements (void);
+int declaration(void);
+int statement(void);
+
+int main();
+
+#endif //_SYNT_H_

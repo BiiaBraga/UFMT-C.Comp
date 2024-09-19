@@ -1,0 +1,15 @@
+2. Um programa para contar a quantidade de vezes que a letra 'a' aparece na string
+localizada na posição 0x40
+
+
+addi x1, x0, 40
+addi x2, x0, 97
+addi x3, x0, 0
+lb x4, 0(x1)
+beq x4, x0, +20
+addi x1, x1, 1
+bne x2, x4, -12
+addi x3, x3, 1
+jal x0, -20
+jal x0, 0
+

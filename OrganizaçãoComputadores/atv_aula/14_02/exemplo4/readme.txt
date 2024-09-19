@@ -1,0 +1,1 @@
+fazer uma linha vermelha de pixel

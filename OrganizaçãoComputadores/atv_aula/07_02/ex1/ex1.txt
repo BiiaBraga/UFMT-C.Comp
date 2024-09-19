@@ -1,0 +1,10 @@
+3. Imprima os vale até encontrar o 0
+
+lui x1, 0xc0000
+addi x2, x0, 40
+lb x3, 0(x2)
+beq x3, x0, +16
+sb x3, 0(x1)
+addi x2, x2, 1
+jal x0, -16
+jal x0, 0

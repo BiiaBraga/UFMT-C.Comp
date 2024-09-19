@@ -1,0 +1,13 @@
+Contar o numero de vezes que o botão foi pressionado
+
+jal x0, +20
+sb x0, 8(x1)   		#limpar o bit 'pressionado'
+sb x0, 12(x1)		#limpar o bit 'liberado'
+addi x3, x3, 1		#conta
+mret
+lui x1, 0xd0000
+addi x2, x0, 128
+sb x2, 0(x1)		#configura botão 1
+sb x2, 4(x1)		#habilita interrupção do botão
+jal x0, 0		#faz alguma coisa
+

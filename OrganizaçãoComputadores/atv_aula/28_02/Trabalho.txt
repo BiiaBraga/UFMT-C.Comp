@@ -1,0 +1,13 @@
+PARA BAIXO:
+
+sb x0, 0(x2)
+addi x2, x2, 32
+sb x3, 0(x2)
+jal x0, (flag)
+
+PARA ACIMA:
+
+sb x0, 0(x2)
+addi x2, x2, -32
+sb x3, 0(x2)
+jal x0, (flag)

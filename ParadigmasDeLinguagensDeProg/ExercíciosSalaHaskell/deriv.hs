@@ -1,0 +1,1 @@
+deriv (\x -> x*x*x) 0.0001 1 where deriv f dx = \x -> (f(x + dx) - f(x)) / dx

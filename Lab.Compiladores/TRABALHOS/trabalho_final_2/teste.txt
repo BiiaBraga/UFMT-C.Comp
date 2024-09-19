@@ -1,0 +1,42 @@
+float total ;
+float media ;
+int impar ;
+string empresa ;
+
+{
+    string nome ;
+    float var_x ;
+    float var_y ;
+
+    empresa = "UFMT" ;
+    nome = 4;
+    write ( "Escreva seu nome:" );
+    read ( nome ) ;
+
+    read ( var_x ) ;
+    read ( var_y ) ;
+    total = var_x + var_y ;
+    media = total / 2 ;
+
+    impar = 0 ;
+    while ( total > 0 ) {
+        if ( impar == 0 ) {
+            impar = 1 ;
+        } else {
+            impar = 0 ;
+        }
+        total = total - 1;
+    }
+
+    write ( empresa ) ;
+    write ( nome ) ;
+    write ( "Sua media eh:" ) ;
+    write ( media ) ;
+    write ( "Seu numero eh " );
+
+    if ( impar == 1 ) {
+        write ( "impar" ) ;
+    } else {
+       write ( "par" ) ;
+    }
+}

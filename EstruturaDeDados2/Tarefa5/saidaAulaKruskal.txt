@@ -1,0 +1,5 @@
+------------TESTE-----------
+
+Tempo para Kruskal: 0.005000 segundos
+Custo total da árvore geradora mínima: 37
+

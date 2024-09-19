@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interface com Abas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            background-color: #f0f0f0;
+        }
+        .tabs {
+            display: flex;
+            cursor: pointer;
+            background-color: #ccc;
+        }
+        .tab {
+            flex: 1;
+            padding: 20px;
+            text-align: center;
+            background-color: #f0b7e9;
+            border-bottom: 2px solid #f1c5e8;
+            transition: background-color 0.3s, border-bottom-color 0.3s;
+        }
+        .tab.active {
+            background-color: #fff;
+            border-bottom: 2px solid #ff00d9;
+        }
+        .content {
+            flex: 1;
+            padding: 20px;
+            display: none;
+            overflow-y: auto;
+        }
+        .content.active {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="tabs">
+        <div class="tab active" data-tab="1">NCT 127</div>
+        <div class="tab" data-tab="2">NCT Dream</div>
+        <div class="tab" data-tab="3">WayV</div>
+    </div>
+    <div id="content-1" class="content active">
+        <t1>RESUMO</t1>
+        <p>NCT 127 (hangul: 엔시티 127; rr: ensiti il-i-chil; estilizado como nct127, sendo NCT um acrônimo para Neo Culture Technology e 127 marca a coordenada de longitude de Seul)[2] é a segunda subunidade oficial do grupo masculino sul-coreano NCT formado pela SM Entertainment.[3] A subunidade estreou em julho de 2016, composta por sua formação original de sete membros: Taeil, Taeyong, Yuta, Jaehyun, Winwin, Mark e Haechan, com o lançamento de seu primeiro extended play NCT #127, que foi um sucesso comercial após o seu lançamento e ganhou várias indicações para a subunidade, e eventualmente ganhou o título de Melhor Novo Grupo em vários prêmios de música da Coreia do Sul em 2016.[4] Os membros Doyoung e Johnny foram adicionados à subunidade em dezembro de 2016, antes de seu próximo EP Limitless em 2017.[5] Jungwoo foi então apresentado como o décimo e último membro da subunidade em setembro de 2018, seguido pelo primeiro álbum de estúdio, Regular-Irregular, do grupo no final de outubro de 2018. Entretanto Winwin não faz mais parte do grupo.</p>
+        <t1>MEMBROS</t1>
+        <p>Taeil (태일) – Vocalista principal.[116]
+            Johnny (쟈니) – Rapper líder, dançarino líder e vocalista de apoio.
+            Taeyong (태용) – Líder, rapper principal, dançarino principal, vocalista, visual e center.
+            Yuta (유타) – Dançarino principal, rapper e vocalista.
+            Doyoung (도영) – Vocalista principal.[116]
+            Jaehyun (재현) – Vocalista líder, dançarino líder, visual e rapper de apoio.
+            Winwin (윈윈) – Dançarino líder e vocalista de apoio.
+            Jungwoo (정우) – Vocalista líder e dançarino líder.
+            Mark (마크) – Rapper principal, dançarino principal e vocalista.
+            Haechan (해찬) – Vocalista líder e dançarino líder.</p>
+    </div>
+    <div id="content-2" class="content">
+        <t1>RESUMO</t1>
+        <p>NCT Dream (em coreano: 엔시티 드림) é a terceira subunidade oficial do grupo masculino sul-coreano NCT formado pela SM Entertainment em 2016, com um sistema rotacional de membros sendo composta apenas por membros adolescentes, sendo posteriormente suspenso em 2020, quando os membros se tornaram adultos.[1] A subunidade estreou em agosto de 2016 com o lançamento do single "Chewing Gum".[2] O grupo consiste em sete membros: Mark, Renjun, Jeno, Haechan, Jaemin, Chenle e Jisung.[3][4] O NCT Dream foi reconhecido internacionalmente como um dos artistas mais notáveis da adolescência de sua época, conhecido pela música que reflete o crescimento da juventude.</p>
+        <t1>MEMBROS</t1>
+        <p>Mark (마크) – Rapper principal, dançarino líder, vocalista de apoio e face(também é considerado líder do grupo embora não-oficialmente).
+            Renjun (런쥔) – Vocalista principal e dançarino.
+            Jeno (제노) – Visual, dançarino líder, rapper líder e vocalista de apoio.
+            Haechan (해찬) – Vocalista principal e dançarino.
+            Jaemin (재민) – Visual, dançarino líder, rapper e vocalista de apoio.
+            Chenle (천러) – Vocalista principal e dançarino.
+            Jisung (지성) – Dançarino principal, vocalista, rapper e maknae (integrante mais novo).</p>
+    </div>
+    <div id="content-3" class="content">
+        <t1>RESUMO</t1>
+        <p>WayV (em chinês: 威神V, WeiShen V) é um grupo masculino chinês, que serve como quarta subunidade oficial e subunidade chinesa do grupo masculino sul-coreano NCT.[2] O grupo, composto por seis membros – Kun, Ten, Winwin, Xiaojun, Hendery e Yangyang – teve sua estreia em janeiro de 2019 com o lançamento do single álbum The Vision.[3][4] Lucas deixou o grupo oficialmente em 10 de maio de 2023.
+            Eles ganharam o prêmio de Melhor Novo Artista Asiático no Mnet Asian Music Awards 2019. Em 2020, o grupo lançou seu primeiro álbum de estúdio, intitulado Awaken the World.</p>
+        <t1>MEMBROS</t1>
+        <p>Kun (錕, 钱锟) – Líder, vocalista principal e rapper de apoio.
+            Ten (李永钦) – Dançarino principal, vocalista principal e rapper de apoio.
+            Winwin (昀昀, 董思成) – Dançarino líder, rapper líder, vocalista de apoio e visual.
+            Xiaojun (肖俊, 肖德俊) – Vocalista principal e rapper de apoio.
+            Hendery (黄冠亨) – Rapper principal, dançarino líder, vocalista de apoio e visual.
+            Yangyang (刘扬扬) – Rapper principal, dançarino principal e vocalista de apoio.</p>
+    </div>
+
+    <script>
+        const tabs = document.querySelectorAll('.tab');
+        const contents = document.querySelectorAll('.content');
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                const target = tab.getAttribute('data-tab');
+
+                tabs.forEach(t => t.classList.remove('active'));
+                tab.classList.add('active');
+
+                contents.forEach(content => {
+                    content.classList.remove('active');
+                    if (content.id === `content-${target}`) {
+                        content.classList.add('active');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

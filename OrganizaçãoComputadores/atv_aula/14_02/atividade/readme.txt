@@ -1,0 +1,1 @@
+Fazer 256 pixel, de todas as cores possiveis, sem repetir

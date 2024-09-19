@@ -1,0 +1,5 @@
+Quando x=9 e y=11 a saída é:  *****
+                              $$$$$
+
+
+Quando x=11 e y=9 a saída é: $$$$$
