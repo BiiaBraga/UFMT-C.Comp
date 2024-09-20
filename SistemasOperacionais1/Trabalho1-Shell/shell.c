@@ -17,7 +17,7 @@
 
 // prototipo das funções
 void pwd();
-void cd();
+void cd(char*);
 void compilacao(const char *nome_do_arquivo);
 
 //-------- funções -------- //
@@ -49,38 +49,11 @@ void pwd(){
 
 //cd
 void cd(char *path) {
-    struct stat info;
 
-    // Se o caminho estiver vazio ou NULL
-    if (path == NULL || strlen(path) == 0) {
-        fprintf(stderr, "Erro: Caminho não fornecido.\n");
-        return;
-    }
-
-    // Se o argumento for "..", volta para o diretório anterior
-    if (strcmp(path, "..") == 0) {
-        if (chdir("..") != 0) {
-            perror("Erro ao voltar para o diretório anterior");
-        }
-        return;
-    }
-
-    // Verifica se o argumento é um diretório válido
-    if (stat(path, &info) == 0) {
-        // Verifica se é um diretório
-        if (S_ISDIR(info.st_mode)) {
-            // Tenta mudar para o diretório
-            if (chdir(path) != 0) {
-                perror("Erro ao mudar para o diretório especificado");
-            } else {
-                printf("Diretório alterado para: %s\n", path); // Confirmação de sucesso
-            }
-        } else {
-            fprintf(stderr, "Erro: %s não é um diretório.\n", path);
-        }
-    } else {
-        // O diretório não existe
-        perror("Erro ao acessar o diretório");
+    if (chdir(path) != 0){ 
+        printf("Caminho inválido!\n");
+    }else{
+        printf("Consegui entrar no diretório!\n");
     }
 }
 
@@ -88,7 +61,7 @@ void cd(char *path) {
 void compilacao(const char *nome_do_arquivo) {
     char nome_arquivo_c[MAX_WORD];
     char nome_arquivo_executavel[MAX_WORD];
-    struct stat st_c;
+    struct stat st_c, st_executavel;
     int pid;
 
     // Constrói o nome do arquivo .c
@@ -96,35 +69,88 @@ void compilacao(const char *nome_do_arquivo) {
     // Constrói o nome do arquivo executável
     snprintf(nome_arquivo_executavel, sizeof(nome_arquivo_executavel), "./%s", nome_do_arquivo);
 
-    // Verifica se o arquivo .c existe
-    if (stat(nome_arquivo_c, &st_c) < 0) {
-        fprintf(stderr, "Arquivo não encontrado.\n");
-        exit(1);
-    }
+    // Verifica se o arquivo executável já existe
+    if (stat(nome_arquivo_executavel, &st_executavel) == 0) {
+        
+        // Verifica se o arquivo .c existe
+        if (stat(nome_arquivo_c, &st_c) < 0) {
+            fprintf(stderr, "Arquivo fonte %s não encontrado.\n", nome_arquivo_c);
+            exit(1);
+        }
 
-    // Compila o arquivo .c
-    pid = fork();
-    if (pid < 0) {
-        perror("fork falhou");
-        exit(1);
-    } else if (pid == 0) {
-        // Processo filho
-        execlp("gcc", "gcc", nome_arquivo_c, "-o", nome_do_arquivo, NULL);
-        perror("Erro ao compilar");
-        exit(1);
+        // Compara as datas de modificação dos arquivos .c e executável
+        if (difftime(st_c.st_mtime, st_executavel.st_mtime) <= 0) {
+            // Se o arquivo executável é mais recente ou igual, apenas executa
+            printf("O arquivo %s já está atualizado. Executando...\n", nome_do_arquivo);
+            execlp(nome_arquivo_executavel, nome_do_arquivo, NULL);
+            perror("Erro ao executar o arquivo");
+            exit(1);
+
+        } else {
+
+            //O arq .c é mais recente de que o programa executavel
+            printf("O arquivo %s.c foi modificado. Recompilando...\n", nome_arquivo_c);
+            
+            // Compila o arquivo .c
+            pid = fork();
+            if (pid < 0) {
+                perror("fork falhou");
+                exit(1);
+            } else if (pid == 0) {
+                // Processo filho
+                execlp("gcc", "gcc", nome_arquivo_c, "-o", nome_do_arquivo, NULL);
+                perror("Erro ao compilar");
+                exit(1);
+
+            } else {
+                // Processo pai
+                wait(NULL); // Espera o processo filho terminar
+
+                // Executa o arquivo compilado
+                execlp(nome_arquivo_executavel, nome_do_arquivo, NULL);
+                perror("Erro ao executar o arquivo compilado");
+                exit(1);
+
+            }
+        }
+
     } else {
-        // Processo pai
-        wait(NULL); // Espera o processo filho terminar
 
-        // Executa o arquivo compilado
-        execlp(nome_arquivo_executavel, nome_do_arquivo, NULL);
-        perror("Erro ao executar o arquivo compilado");
-        exit(1);
+        // Chegou aqui pq o arq .o não existe
+        // Verifica se o arquivo .c existe
+        if (stat(nome_arquivo_c, &st_c) < 0) {
+            fprintf(stderr, "Arquivo não encontrado.\n");
+            exit(1);
+        }
+
+        // Compila o arquivo .c
+        pid = fork();
+        if (pid < 0) {
+            perror("fork falhou");
+            exit(1);
+        } else if (pid == 0) {
+            // Processo filho
+            execlp("gcc", "gcc", nome_arquivo_c, "-o", nome_do_arquivo, NULL);
+            perror("Erro ao compilar");
+            exit(1);
+
+        } else {
+            // Processo pai
+            wait(NULL); // Espera o processo filho terminar
+
+            // Executa o arquivo compilado
+            execlp(nome_arquivo_executavel, nome_do_arquivo, NULL);
+            perror("Erro ao executar o arquivo compilado");
+            exit(1);
+
+        }
+        
     }
 }
 
 //main
 int main() {
+
     //cabeçalho do shell
     cabecalho();
 
@@ -149,62 +175,63 @@ int main() {
         }
         argumento[i] = NULL; // O último argumento deve ser NULL para execvp
 
-        // Cria um processo filho
-        int pid = fork();
+        //pwd
+        if (strcmp(argumento[0], "pwd") == 0) {
+            pwd();
 
-        if (pid < 0) {
-            fprintf(stderr, "fork falhou!\n");
-            exit(1);
-
-        } else if (pid == 0) {
-            // Código do filho
-
-            //ls
-            if (strcmp(argumento[0], "ls") == 0) {
-                execvp("/bin/ls", argumento);
-
-            //cd
-            } else if(strcmp(argumento[0], "cd") == 0) {
-                cd(argumento[1]);
+        //cd
+        } else if (strcmp(argumento[0], "cd") == 0) {
+            cd(argumento[1]);
+        
+        } else {
             
-            //date
-            } else if(strcmp(argumento[0], "date") == 0){
-                execvp("/bin/date", argumento);
+            // Cria um processo filho
+            int pid = fork();
 
-            //pwd
-            } else if(strcmp(argumento[0], "pwd") == 0){
-                pwd();
+            if (pid < 0) {
+                fprintf(stderr, "fork falhou!\n");
+                exit(1);
 
-            //compilação (./)
-            } else if(strstr(argumento[0], "./") == argumento[0]){
-                compilacao(argumento[0] + 2); 
+            } else if (pid == 0) {
+                // Código do filho
 
-            //rm
-            } else if(strcmp(argumento[0], "rm") == 0){
-                execvp("/bin/rm", argumento); 
+                //ls
+                if (strcmp(argumento[0], "ls") == 0) {
+                    execvp("/bin/ls", argumento);
+                //date
+                } else if(strcmp(argumento[0], "date") == 0){
+                    execvp("/bin/date", argumento);
+                //compilação (./)
+                } else if(strstr(argumento[0], "./") == argumento[0]){
+                    compilacao(argumento[0] + 2); 
 
-            //clear
-            } else if(strcmp(argumento[0], "clear") == 0){
-                execvp("/bin/clear", argumento);
-            //touch
-            } else if(strcmp(argumento[0], "touch") == 0){
-                execlp("touch", "touch", argumento[1], NULL);
+                //rm
+                } else if(strcmp(argumento[0], "rm") == 0){
+                    execvp("/bin/rm", argumento); 
 
-            //mkdir
-            } else if(strcmp(argumento[0], "mkdir") == 0){
-                execlp("mkdir", "mkdir", argumento[1], NULL);
+                //clear
+                } else if(strcmp(argumento[0], "clear") == 0){
+                    execvp("/bin/clear", argumento);
+                //touch
+                } else if(strcmp(argumento[0], "touch") == 0){
+                    execlp("touch", "touch", argumento[1], NULL);
+
+                //mkdir
+                } else if(strcmp(argumento[0], "mkdir") == 0){
+                    execlp("mkdir", "mkdir", argumento[1], NULL);
+
+                } else {
+                    printf("Comando não encontrado!\n");
+                }
+                exit(0); // Certifica-se que o filho vai terminar após executar o comando
 
             } else {
-                printf("Comando não encontrado!\n");
+                // Pai espera o filho terminar
+                wait(NULL);
             }
-            exit(0); // Certifica-se que o filho vai terminar após executar o comando
 
-        } else {
-            // Pai espera o filho terminar
-            wait(NULL);
-        }
+         }
     }
 
-    printf("Shell encerrado!\n");
     return 0;
 }
