@@ -15,6 +15,9 @@
 #define MAX_ARGS 10
 #define COMPILE_TIMEOUT 600 // Tempo de timeout em segundos (ex: 10 minutos)
 
+//---- variáveis globais ----//
+char caminho[PATH_MAX];  // Buffer para armazenar o CAMINHO
+
 // prototipo das funções
 void pwd();
 void cd(char*);
@@ -183,6 +186,32 @@ int main() {
         } else if (strcmp(argumento[0], "cd") == 0) {
             cd(argumento[1]);
         
+        //CAMINHO=
+        }else if(strncmp(argumento[0], "CAMINHO=", 8) == 0){
+                    
+            printf("IDENTIFIQUEI O CAMINHO=\n");
+
+            if (argumento[0][9] != '\0') {
+                setenv("CAMINHO", argumento[0]+8, 1);
+                printf("CAMINHO definido para: %s\n", getenv("CAMINHO"));
+                char *valor_caminho = getenv("CAMINHO");
+                printf("verificando CAMINHO atual: %s\n", valor_caminho);  // Exibe o valor da variável de ambiente
+            } else {
+                printf("Por favor, forneça um diretório para o CAMINHO.\n");
+            }
+                                    
+        //$CAMINHO
+        }else if(strcmp(argumento[0], "$CAMINHO") == 0){
+
+            char *valor_caminho = getenv("CAMINHO");
+
+            if (valor_caminho != NULL) {
+                printf("CAMINHO atual: %s\n", valor_caminho);
+            } else {
+                printf("CAMINHO não está definido.\n");
+            }
+
+        //outros códigos
         } else {
             
             // Cria um processo filho
@@ -220,6 +249,7 @@ int main() {
                 } else if(strcmp(argumento[0], "mkdir") == 0){
                     execlp("mkdir", "mkdir", argumento[1], NULL);
 
+                //comando não encontrado
                 } else {
                     printf("Comando não encontrado!\n");
                 }
