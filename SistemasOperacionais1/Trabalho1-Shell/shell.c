@@ -5,43 +5,44 @@
 #include <sys/wait.h>
 #include <sys/types.h>
 #include <string.h>
-#include <limits.h>
 #include <sys/stat.h>
 #include <time.h>
-#include <dirent.h>
 
 //------- constantes -------//
 #define MAX_WORD 100
 #define MAX_ARGS 10
-#define COMPILE_TIMEOUT 600 // Tempo de timeout em segundos (ex: 10 minutos)
+#define COMPILE_TIMEOUT 600
 
 //---- variáveis globais ----//
-char caminho[PATH_MAX];  // Buffer para armazenar o CAMINHO
+char caminho[4096];  // Buffer para armazenar o CAMINHO
 
 // prototipo das funções
 void pwd();
 void cd(char*);
-void compilacao(const char *nome_do_arquivo);
+void compilacao(const char*);
+void executar_com_pipe(char *comando1[], char *comando2[]);
+void dividir_comando(char *comando, char *comando1[], char *comando2[]);
 
 //-------- funções -------- //
 
 //cabeçalho
 void cabecalho(){
+
     //cabeçalho do shell
     printf("\n\n");
-    printf("          P  /_\\  P                               \n");
-    printf("         /_\\_|_|_/_\\                             \n");
-    printf("     n_n | ||. .|| | n_n         Bem vindo ao      \n");
-    printf("     |_|_|nnnn nnnn|_|_|         nosso shell!      \n");
-    printf("    |" "  |  |_|  |"  " |                          \n");
-    printf("    |_____| ' _ ' |_____|                          \n");
-    printf("          \\__|_|__/                               \n");
+    printf("          P  /_\\  P                                           \n");
+    printf("         /_\\_|_|_/_\\                                         \n");
+    printf("     n_n | ||. .|| | n_n              Bem vindo ao             \n");
+    printf("     |_|_|nnnn nnnn|_|_|              nosso shell!             \n");
+    printf("    |" "  |  |_|  |"  " |                                      \n");
+    printf("    |_____| ' _ ' |_____|    By: Beatriz Braga e Lucas Silva   \n");
+    printf("          \\__|_|__/                                           \n");
     printf("\n\n");
 }
 
 //pwd
 void pwd(){
-    char dir[PATH_MAX];  // Buffer para armazenar o caminho do diretório
+    char dir[4096];  // Buffer para armazenar o caminho do diretório
 
     if (getcwd(dir, sizeof(dir)) != NULL) {
         printf("%s\n", dir);  // Imprime o diretório atual
@@ -56,7 +57,7 @@ void cd(char *path) {
     if (chdir(path) != 0){ 
         printf("Caminho inválido!\n");
     }else{
-        printf("Consegui entrar no diretório!\n");
+        //printf("Consegui entrar no diretório!\n");
     }
 }
 
@@ -151,7 +152,78 @@ void compilacao(const char *nome_do_arquivo) {
     }
 }
 
-//main
+// Função para executar comando com pipe
+void executar_com_pipe(char *comando1[], char *comando2[]) {
+    int pipefd[2];
+    pid_t pid1, pid2;
+
+    if (pipe(pipefd) == -1) {
+        perror("Falha ao criar pipe");
+        exit(EXIT_FAILURE);
+    }
+
+    pid1 = fork();
+    if (pid1 == -1) {
+        perror("Falha ao criar o primeiro processo");
+        exit(EXIT_FAILURE);
+    }
+
+    if (pid1 == 0) {
+        // Primeiro processo (comando1)
+        close(pipefd[0]);  // Fecha a leitura do pipe
+        dup2(pipefd[1], STDOUT_FILENO);  // Redireciona a saída padrão para o pipe
+        close(pipefd[1]);  // Fecha a escrita do pipe
+        execvp(comando1[0], comando1);  // Executa o comando
+        perror("Erro ao executar o primeiro comando");
+        exit(EXIT_FAILURE);
+    }
+
+    pid2 = fork();
+    if (pid2 == -1) {
+        perror("Falha ao criar o segundo processo");
+        exit(EXIT_FAILURE);
+    }
+
+    if (pid2 == 0) {
+        // Segundo processo (comando2)
+        close(pipefd[1]);  // Fecha a escrita do pipe
+        dup2(pipefd[0], STDIN_FILENO);  // Redireciona a entrada padrão para o pipe
+        close(pipefd[0]);  // Fecha a leitura do pipe
+        execvp(comando2[0], comando2);  // Executa o comando
+        perror("Erro ao executar o segundo comando");
+        exit(EXIT_FAILURE);
+    }
+
+    // Processo pai
+    close(pipefd[0]);
+    close(pipefd[1]);
+    waitpid(pid1, NULL, 0);  // Espera o primeiro processo terminar
+    waitpid(pid2, NULL, 0);  // Espera o segundo processo terminar
+}
+
+// Função para dividir o comando em partes quando ocorre um pipe
+void dividir_comando(char *comando, char *comando1[], char *comando2[]) {
+    char *parte1 = strtok(comando, "|");
+    char *parte2 = strtok(NULL, "|");
+
+    // Divide a primeira parte em argumentos
+    int i = 0;
+    comando1[i] = strtok(parte1, " ");
+    while (comando1[i] != NULL) {
+        i++;
+        comando1[i] = strtok(NULL, " ");
+    }
+
+    // Divide a segunda parte em argumentos
+    i = 0;
+    comando2[i] = strtok(parte2, " ");
+    while (comando2[i] != NULL) {
+        i++;
+        comando2[i] = strtok(NULL, " ");
+    }
+}
+
+// ------- main ------- //
 int main() {
 
     //cabeçalho do shell
@@ -167,7 +239,21 @@ int main() {
         fgets(input, MAX_WORD, stdin);
         
         // Remove o '\n' do final da string
-        input[strcspn(input, "\n")] = 0;
+        if (strcmp(input,"\n") == 0){
+            //printf("O comando foi só um enter\n");
+            continue;
+        } else {
+            input[strcspn(input, "\n")] = 0;
+        }
+
+        // Verifica se contém um pipe
+        if (strchr(input, '|') != NULL) {
+            //printf("IDENTIFIQUEI O PIPE\n");
+            char *comando1[MAX_ARGS], *comando2[MAX_ARGS];
+            dividir_comando(input, comando1, comando2);
+            executar_com_pipe(comando1, comando2);
+            continue;
+        }
 
         // Divide o input em comando e argumentos
         int i = 0;
@@ -176,7 +262,7 @@ int main() {
             i++;
             argumento[i] = strtok(NULL, " ");
         }
-        argumento[i] = NULL; // O último argumento deve ser NULL para execvp
+        argumento[i] = NULL;
 
         //pwd
         if (strcmp(argumento[0], "pwd") == 0) {
@@ -189,13 +275,13 @@ int main() {
         //CAMINHO=
         }else if(strncmp(argumento[0], "CAMINHO=", 8) == 0){
                     
-            printf("IDENTIFIQUEI O CAMINHO=\n");
+            //printf("IDENTIFIQUEI O CAMINHO=\n");
 
             if (argumento[0][9] != '\0') {
                 setenv("CAMINHO", argumento[0]+8, 1);
-                printf("CAMINHO definido para: %s\n", getenv("CAMINHO"));
+                //printf("CAMINHO definido para: %s\n", getenv("CAMINHO"));
                 char *valor_caminho = getenv("CAMINHO");
-                printf("verificando CAMINHO atual: %s\n", valor_caminho);  // Exibe o valor da variável de ambiente
+                //printf("verificando CAMINHO atual: %s\n", valor_caminho);  // Exibe o valor da variável de ambiente
             } else {
                 printf("Por favor, forneça um diretório para o CAMINHO.\n");
             }
@@ -206,12 +292,12 @@ int main() {
             char *valor_caminho = getenv("CAMINHO");
 
             if (valor_caminho != NULL) {
-                printf("CAMINHO atual: %s\n", valor_caminho);
+                printf(" %s\n", valor_caminho);
             } else {
                 printf("CAMINHO não está definido.\n");
             }
 
-        //outros códigos
+        //outros comandos
         } else {
             
             // Cria um processo filho
@@ -224,37 +310,22 @@ int main() {
             } else if (pid == 0) {
                 // Código do filho
 
-                //ls
-                if (strcmp(argumento[0], "ls") == 0) {
-                    execvp("/bin/ls", argumento);
-                //date
-                } else if(strcmp(argumento[0], "date") == 0){
-                    execvp("/bin/date", argumento);
-                //compilação (./)
-                } else if(strstr(argumento[0], "./") == argumento[0]){
-                    compilacao(argumento[0] + 2); 
+                char *caminho_comandos = getenv("CAMINHO");
+                //verifica se CAMINHO foi definido ou não
+                if (caminho_comandos != NULL) {
+                    char caminho_cmd[256];
 
-                //rm
-                } else if(strcmp(argumento[0], "rm") == 0){
-                    execvp("/bin/rm", argumento); 
+                    snprintf(caminho_cmd, sizeof(caminho_cmd), "%s/%s", caminho_comandos, argumento[0]);
+                    // Executa o comando, de modo que procura o programa no caminho
+                    execv(caminho_cmd, argumento);
+                    fprintf(stderr, "%s: comando não encontrado!\n", argumento[0]); // Se execv falhar, imprime o erro
 
-                //clear
-                } else if(strcmp(argumento[0], "clear") == 0){
-                    execvp("/bin/clear", argumento);
-                //touch
-                } else if(strcmp(argumento[0], "touch") == 0){
-                    execlp("touch", "touch", argumento[1], NULL);
+                    exit(0); // Certifica-se que o filho vai terminar após executar o comando
 
-                //mkdir
-                } else if(strcmp(argumento[0], "mkdir") == 0){
-                    execlp("mkdir", "mkdir", argumento[1], NULL);
-
-                //comando não encontrado
                 } else {
-                    printf("Comando não encontrado!\n");
+                    printf("CAMINHO não foi definido!\n");
                 }
-                exit(0); // Certifica-se que o filho vai terminar após executar o comando
-
+                
             } else {
                 // Pai espera o filho terminar
                 wait(NULL);
