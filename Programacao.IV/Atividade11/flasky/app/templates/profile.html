@@ -1,0 +1,19 @@
+{% extends "base.html"%}
+{%block title%}Profile{%endblock%}
+{%block page_content%}
+
+<table border="1">
+    <tr>
+        <td><strong>Username:</strong> {{current_user.username}}</td>
+    </tr>
+        
+    <tr>
+        <td><strong>Email:</strong> {{current_user.email}}</td>
+    </tr>
+
+    <tr>
+        <td><strong>Escolaridade:</strong> {{current_user.school}}</td>
+    </tr>
+</table>
+
+{%endblock%}
