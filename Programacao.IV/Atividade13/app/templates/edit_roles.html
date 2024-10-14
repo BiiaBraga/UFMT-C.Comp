@@ -1,0 +1,41 @@
+
+{% extends "base.html" %}
+{% import "bootstrap5/form.html" as wtf %} 
+
+{% block title %}Flasky - Edit Users Roles{% endblock %}
+
+{% block page_content %}
+<div class="page-header">
+    <h1>Set Roles</h1>
+</div>
+
+<table>
+    <tr>
+        <thead>
+            <td>Username</td>
+            <td>Email</td>
+            <td>Permission</td>
+            <td>Set Roles</td>
+        </thead>
+    </tr>
+
+    {% for user in users %}
+    <tr>
+        <tbody>
+            <td>{{ user.username }}</td>
+            <td>{{ user.email }}</td>
+            <td>{{ user.role.name }}</td>
+            <td>
+                <form method="POST", action="{{url_for('main.set_roles')}}">
+                    {{form.hidden_tag()}}
+                    <input type="hidden" name="user_id" value="{{ user.id }}">
+                    {{form.role(class="form-control")}}
+                    {{form.submit(class="btn btn-primary")}}
+                </form>
+            </td>
+        </tbody>
+    </tr>
+    {% endfor %}
+</table>
+
+{% endblock %}
