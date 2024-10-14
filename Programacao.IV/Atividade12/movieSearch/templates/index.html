@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Info</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Buscar Informações de um Filme</h1>
+    <form id="movieForm">
+        <input type="text" id="movieInput" placeholder="Digite o nome do Filme" required>
+        <button type="submit">Buscar</button>
+    </form>
+
+    <div id="result"></div>
+
+    <script>
+        document.getElementById('movieForm').addEventListener('submit', async function(event) {
+            event.preventDefault();
+            const movieInput = document.getElementById('movieInput').value.trim();
+            let url = `/api/movie/name/${movieInput}`
+                
+           
+
+            const response = await fetch(url, {
+                method: 'GET'
+            });
+
+            const resultDiv = document.getElementById('result');
+            resultDiv.innerHTML = '';  // Limpar resultados anteriores
+
+            if (response.ok) {
+                const data = await response.json();
+                console.log(data)
+
+                if (Array.isArray(data)) {
+                    // Exibe todos os Filmes se a resposta for um array
+                    data.forEach(movie => {
+                        resultDiv.innerHTML += `
+                            <h2>${movie.titulo.charAt(0).toUpperCase() + movie.titulo.slice(1)} (Ano: ${movie.ano})</h2>
+                            <p><strong>Atores:</strong> ${movie.atores.join(', ')}</p>
+                            <img src="${movie.poster_url}" alt="Imagem de ${movie.titulo}" width="200">
+                            <hr>
+                        `;
+                    });
+                } else {
+                    // Exibe apenas um Filme se a resposta não for um array
+                    resultDiv.innerHTML = `
+                        <h2>${data.titulo.charAt(0).toUpperCase() + data.titulo.slice(1)} (ID: ${data.ano})</h2>
+                        <p><strong>Atores:</strong> ${data.atores}</p>
+                        <img src="${data.poster_url}" alt="Imagem de ${data.titulo}" width="200">
+                    `;
+                }
+            } else {
+                const errorData = await response.json();
+                resultDiv.innerHTML = `<p>${errorData.error}</p>`;
+            }
+        });
+    </script>
+</body>
+</html>
