@@ -119,7 +119,8 @@ int menuInicial(){
 
     printf("\nEscolha uma opcao abaixo:\n\n");
     
-    printf("          ☆┌─┐　─┐☆                                   \n");    printf("        　 │▒│ /▒/                                     \n");
+    printf("          ☆┌─┐　─┐☆                                   \n");    
+    printf("        　 │▒│ /▒/                                     \n");
     printf("         　│▒│/▒/                                      \n");
     printf("         　│▒ /▒/─┬─┐       1. Adicionar palavra nova. \n");
     printf("         　│▒│▒|▒│▒│        2. Buscar palavra.         \n");
