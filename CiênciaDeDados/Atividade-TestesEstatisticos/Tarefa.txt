@@ -1,0 +1,134 @@
+Você foi contratado como analista de dados em uma empresa e precisa aplicar testes estatísticos para validar hipóteses sobre diferentes conjuntos de dados. No entanto, os testes estatísticos podem levar a conclusões erradas se seus pressupostos forem violados. Com base nisso, considere os seguintes códigos com testes estatísticos paramétricos e não paramétricos e indique aqueles que podem falhar. Justifique o motivo pelo qual eles podem falhar e indique como resolver os problemas.
+
+Teste 1
+import numpy as np
+
+import scipy.stats as stats
+
+
+np.random.seed(42)
+
+grupo1 = np.random.exponential(scale=2, size=500)
+
+grupo2 = np.random.exponential(scale=2, size=500)
+
+
+# Teste de normalidade
+
+print("Teste de normalidade (Shapiro-Wilk):", stats.shapiro(grupo1))
+
+
+# Teste t
+
+t_stat, p_value = stats.ttest_ind(grupo1, grupo2)
+
+print("Teste t de Student:", p_value)
+
+
+
+
+Teste 2
+grupo1 = np.random.normal(loc=50, scale=10, size=1000)
+
+grupo2 = np.random.exponential(scale=50, size=1000)
+
+
+u_stat, p_value = stats.mannwhitneyu(grupo1, grupo2, alternative='two-sided')
+
+print("Teste de Mann-Whitney U:", p_value)
+
+Teste 3
+x = np.linspace(-10, 10, 1000)
+
+y = x**2 + np.random.normal(0, 5, size=len(x))  # Relação quadrática
+
+
+corr, p_value = stats.pearsonr(x, y)
+
+print("Correlação de Pearson:", corr, p_value)
+
+ 
+
+Teste 4
+grupo1 = np.random.exponential(50, 1000)
+
+grupo2 = np.random.exponential(50, 1000)
+
+grupo3 = np.random.exponential(50, 1000)
+
+
+f_stat, p_value = stats.f_oneway(grupo1, grupo2, grupo3)
+
+print("ANOVA:", p_value) 
+
+ 
+
+Teste 5
+import numpy as np
+
+import scipy.stats as stats
+
+
+np.random.seed(42)
+
+grupo1 = np.random.normal(50, 10, 1000)
+
+grupo2 = np.random.normal(50, 10, 1000)
+
+
+grupo1[::50] = np.nan  # Inserindo NaNs
+
+
+t_stat, p_value = stats.ttest_ind(grupo1, grupo2, nan_policy='propagate')
+
+print("Teste t com NaNs:", p_value)
+
+ 
+
+Teste 6
+grupo1 = np.random.normal(50, 10, 1000)
+
+grupo2 = np.random.normal(50, 10, 50)
+
+
+u_stat, p_value = stats.mannwhitneyu(grupo1, grupo2)
+
+print("Teste de Mann-Whitney U com tamanhos diferentes:", p_value)
+
+ 
+
+Teste 7
+x = np.array([1]*500 + [2]*500)  # Poucos valores distintos
+
+y = np.random.rand(1000)
+
+
+corr, p_value = stats.spearmanr(x, y)
+
+print("Correlação de Spearman com valores repetidos:", corr, p_value)
+
+Teste 8
+grupo1 = np.random.normal(50, 5, 1000)
+
+grupo2 = np.random.normal(50, 20, 1000)  # Variância maior
+
+grupo3 = np.random.normal(50, 50, 1000)  # Variância ainda maior
+
+
+f_stat, p_value = stats.f_oneway(grupo1, grupo2, grupo3)
+
+print("ANOVA sem homocedasticidade:", p_value) 
+
+ 
+
+Teste 9
+grupo1 = np.random.normal(50, 10, 1000)
+
+grupo2 = np.random.exponential(50, 1000)
+
+grupo3 = np.random.uniform(0, 100, 1000)
+
+
+h_stat, p_value = stats.kruskal(grupo1, grupo2, grupo3)
+
+print("Teste de Kruskal-Wallis com distribuições diferentes:", p_value) 
