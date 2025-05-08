@@ -1,0 +1,296 @@
+
+Medidas descritivas (variáveis numéricas):
+       NU_ANO_CENSO  CO_REGIAO_IES    CO_UF_IES  CO_MUNICIPIO_IES  \
+count        2580.0    2580.000000  2580.000000      2.580000e+03   
+mean         2023.0       2.991473    33.424419      3.359970e+06   
+std             0.0       1.069115     9.797450      9.805580e+05   
+min          2023.0       1.000000    11.000000      1.100023e+06   
+25%          2023.0       2.000000    28.000000      2.800982e+06   
+50%          2023.0       3.000000    33.000000      3.304632e+06   
+75%          2023.0       4.000000    41.000000      4.106902e+06   
+max          2023.0       5.000000    53.000000      5.300108e+06   
+
+       IN_CAPITAL_IES  CO_MESORREGIAO_IES  CO_MICRORREGIAO_IES  \
+count     2580.000000         2580.000000          2580.000000   
+mean         0.351163            5.773256            23.129845   
+std          0.477426            4.284582            18.815624   
+min          0.000000            1.000000             1.000000   
+25%          0.000000            3.000000             9.000000   
+50%          0.000000            5.000000            17.000000   
+75%          1.000000            7.000000            32.000000   
+max          1.000000           15.000000            66.000000   
+
+       TP_ORGANIZACAO_ACADEMICA      TP_REDE  TP_CATEGORIA_ADMINISTRATIVA  \
+count               2580.000000  2580.000000                  2580.000000   
+mean                   2.705426     1.877519                     4.078682   
+std                    0.633841     0.327904                     1.021109   
+min                    1.000000     1.000000                     1.000000   
+25%                    3.000000     2.000000                     4.000000   
+50%                    3.000000     2.000000                     4.000000   
+75%                    3.000000     2.000000                     5.000000   
+max                    5.000000     2.000000                     7.000000   
+
+       ...  QT_DOC_EX_60_MAIS  QT_DOC_EX_BRANCA  QT_DOC_EX_PRETA  \
+count  ...        2580.000000       2580.000000      2580.000000   
+mean   ...          18.297674         84.519380         4.115504   
+std    ...          75.033133        225.019244        13.127105   
+min    ...           0.000000          0.000000         0.000000   
+25%    ...           1.000000          8.000000         0.000000   
+50%    ...           3.000000         23.000000         1.000000   
+75%    ...           9.000000         64.000000         3.000000   
+max    ...        2006.000000       5073.000000       211.000000   
+
+       QT_DOC_EX_PARDA  QT_DOC_EX_AMARELA  QT_DOC_EX_INDIGENA  \
+count      2580.000000        2580.000000         2580.000000   
+mean         25.836434           1.535271            0.289147   
+std          78.366096           6.386534            1.999059   
+min           0.000000           0.000000            0.000000   
+25%           2.000000           0.000000            0.000000   
+50%           6.000000           0.000000            0.000000   
+75%          18.000000           1.000000            0.000000   
+max        1684.000000         162.000000           83.000000   
+
+       QT_DOC_EX_COR_ND  QT_DOC_EX_BRA  QT_DOC_EX_EST  \
+count       2580.000000    2580.000000    2580.000000   
+mean          26.452326     141.183333       1.564729   
+std          142.968210     352.935268       9.975779   
+min            0.000000       0.000000       0.000000   
+25%            0.000000      16.000000       0.000000   
+50%            2.000000      39.500000       0.000000   
+75%            8.000000     105.000000       0.000000   
+max         2709.000000    5331.000000     266.000000   
+
+       QT_DOC_EX_COM_DEFICIENCIA  
+count                2580.000000  
+mean                    0.741473  
+std                     2.562939  
+min                     0.000000  
+25%                     0.000000  
+50%                     0.000000  
+75%                     0.000000  
+max                    50.000000  
+
+[8 rows x 71 columns]
+
+Descrição das variáveis categóricas:
+
+Coluna: NO_REGIAO_IES
+NO_REGIAO_IES
+Sudeste         1093
+Nordeste         604
+Sul              396
+Centro-Oeste     290
+Norte            197
+Name: count, dtype: int64
+
+Coluna: NO_UF_IES
+NO_UF_IES
+São Paulo              586
+Minas Gerais           310
+Paraná                 174
+Bahia                  149
+Rio de Janeiro         128
+Goiás                  127
+Rio Grande do Sul      120
+Pernambuco             118
+Santa Catarina         102
+Ceará                  101
+Pará                    77
+Mato Grosso             72
+Espírito Santo          69
+Maranhão                65
+Distrito Federal        61
+Piauí                   48
+Paraíba                 45
+Rondônia                32
+Amazonas                32
+Alagoas                 30
+Mato Grosso do Sul      30
+Rio Grande do Norte     26
+Tocantins               23
+Sergipe                 22
+Amapá                   15
+Acre                     9
+Roraima                  9
+Name: count, dtype: int64
+
+Coluna: SG_UF_IES
+SG_UF_IES
+SP    586
+MG    310
+PR    174
+BA    149
+RJ    128
+GO    127
+RS    120
+PE    118
+SC    102
+CE    101
+PA     77
+MT     72
+ES     69
+MA     65
+DF     61
+PI     48
+PB     45
+RO     32
+AM     32
+AL     30
+MS     30
+RN     26
+TO     23
+SE     22
+AP     15
+AC      9
+RR      9
+Name: count, dtype: int64
+
+Coluna: NO_MUNICIPIO_IES
+NO_MUNICIPIO_IES
+São Paulo         164
+Rio de Janeiro     65
+Brasília           61
+Curitiba           57
+Belo Horizonte     56
+                 ... 
+Amargosa            1
+Alvorada            1
+Alto Santo          1
+Alegre              1
+Aimorés             1
+Name: count, Length: 711, dtype: int64
+
+Coluna: NO_MESORREGIAO_IES
+NO_MESORREGIAO_IES
+Metropolitana de São Paulo         267
+Metropolitana de Belo Horizonte    106
+Metropolitana do Rio de Janeiro     93
+Metropolitana de Curitiba           71
+Centro Goiano                       70
+                                  ... 
+Noroeste Goiano                      1
+Sertão Sergipano                     1
+Sertão Alagoano                      1
+Sul Maranhense                       1
+Vale do Juruá                        1
+Name: count, Length: 131, dtype: int64
+
+Coluna: NO_MICRORREGIAO_IES
+NO_MICRORREGIAO_IES
+São Paulo         199
+Rio de Janeiro     82
+Belo Horizonte     74
+Curitiba           66
+Brasília           61
+                 ... 
+Coari               1
+Arinos              1
+Araçuaí             1
+Araranguá           1
+Aimorés             1
+Name: count, Length: 381, dtype: int64
+
+Coluna: NO_MANTENEDORA
+NO_MANTENEDORA
+CENTRO ESTADUAL DE EDUCACAO TECNOLOGICA PAULA SOUZA         76
+EDITORA E DISTRIBUIDORA EDUCACIONAL S/A                     65
+ANHANGUERA EDUCACIONAL PARTICIPACOES S/A                    48
+SER EDUCACIONAL S.A.                                        31
+UNIESP S.A                                                  26
+                                                            ..
+UNIVERSIDADE FEDERAL DOS VALES DO JEQUITINHONHA E MUCURI     1
+UNIVERSIDADE FEDERAL FLUMINENSE                              1
+UNIVERSIDADE FEDERAL RURAL DA AMAZONIA                       1
+UNIVERSIDADE FEDERAL RURAL DE PERNAMBUCO                     1
+ABC CENTRO DE ESTUDOS LTDA                                   1
+Name: count, Length: 1751, dtype: int64
+
+Coluna: NO_IES
+NO_IES
+FACULDADE DE EDUCAÇÃO TECNOLÓGICA DO ESTADO DO RIO DE JANEIRO - FAETERJ          5
+FACULDADE BRASILEIRA DE TECNOLOGIA                                               2
+FACULDADE DA AMAZÔNIA                                                            2
+FACULDADE CRISTO REI                                                             2
+FACULDADE DE TECNOLOGIA SENAI ROBERTO MANGE                                      2
+                                                                                ..
+CENTRO DE EDUCAÇÃO TECNOLÓGICO DA FUNDAÇÃO INDAIATUBANA DE EDUCAÇÃO E CULTURA    1
+CENTRO DE ENSINO SUPERIOR DE ARCOVERDE                                           1
+CENTRO DE ENSINO SUPERIOR DE BACABEIRA                                           1
+CENTRO DE ENSINO SUPERIOR DE ILHÉUS                                              1
+ACADEMIA DE POLÍCIA MILITAR DE MINAS GERAIS                                      1
+Name: count, Length: 2566, dtype: int64
+
+Coluna: SG_IES
+SG_IES
+29929           1
+1               1
+2               1
+3               1
+25774           1
+               ..
+8               1
+7               1
+6               1
+5               1
+Desconhecido    0
+Name: count, Length: 2581, dtype: int64
+
+Coluna: DS_ENDERECO_IES
+DS_ENDERECO_IES
+Avenida Brasil                15
+Avenida Getúlio Vargas        10
+Avenida Universitária          9
+Avenida Tancredo Neves         7
+Avenida Presidente Kennedy     7
+                              ..
+AV FRANZ VOEGELI               1
+AV MANOEL NOVAIS               1
+AV SÃO JOSÉ                    1
+AV.  RENNO JUNIOR              1
+7a Avenida                     1
+Name: count, Length: 2194, dtype: int64
+
+Coluna: DS_NUMERO_ENDERECO_IES
+DS_NUMERO_ENDERECO_IES
+s/n       170
+S/N       108
+-          28
+100        16
+1000       14
+         ... 
+jan/51      1
+jul/16      1
+km 14       1
+1.191       1
+860         1
+Name: count, Length: 1314, dtype: int64
+
+Coluna: DS_COMPLEMENTO_ENDERECO_IES
+DS_COMPLEMENTO_ENDERECO_IES
+-                                  1446
+Unidade SEDE                         38
+Campus Principal                     35
+#NOME?                               18
+Sede                                 15
+                                   ... 
+prédio                                1
+sala 126, Chácara Santo Antônio       1
+sl 05                                 1
+térreo                                1
+(Centro Comercial Barueri)            1
+Name: count, Length: 927, dtype: int64
+
+Coluna: NO_BAIRRO_IES
+NO_BAIRRO_IES
+Centro           478
+CENTRO            35
+Boa Vista         22
+Bela Vista        19
+Universitário     16
+                ... 
+s/n                1
+chapadão           1
+Zé Garoto          1
+Zona III           1
+Adrianopolis       1
+Name: count, Length: 1319, dtype: int64
