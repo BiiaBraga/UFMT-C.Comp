@@ -1,0 +1,33 @@
+Seminários
+Duração: 45 min de apresentação + 15 min de discussão/prática
+
+Formato: Apresentação + Atividade prática em grupo
+
+Grupos: três alunos por grupo
+
+1⃣Técnicas de Análise Exploratória e Interpretação de Gráficos Estatísticos
+Material: Artigo 1
+
+Atividade Prática:
+
+● Criar gráficos exploratórios com Pandas, Matplotlib e Seaborn
+
+● Analisar padrões em um conjunto de dados real
+
+2⃣Guia Prático para Análise e Pré-processamento de Dados
+Material: Artigo 2
+
+Atividade Prática:
+
+● Aplicação de técnicas de pré-processamento com Python (Pandas & Scikit-learn)
+
+● Comparação do impacto da limpeza de dados na análise
+
+3⃣Automatizando Tarefas com Python para Substituir Excel
+Material: Artigo 3
+
+Atividade Prática:
+
+● Converter uma planilha Excel em um script Python automatizado
+
+● Criar um relatório dinâmico com gráficos e estatísticas
