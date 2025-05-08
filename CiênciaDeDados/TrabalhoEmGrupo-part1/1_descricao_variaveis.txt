@@ -1,0 +1,282 @@
+
+Medidas descritivas (variáveis numéricas):
+       NU_ANO_CENSO      CO_REGIAO          CO_UF  CO_MUNICIPIO  \
+count      671610.0  671610.000000  671610.000000  6.716100e+05   
+mean         2023.0       2.965514      33.148077  3.332616e+06   
+std             0.0       1.155180      10.378401  1.034412e+06   
+min          2023.0      -1.000000      -1.000000 -1.000000e+00   
+25%          2023.0       2.000000      29.000000  2.910503e+06   
+50%          2023.0       3.000000      35.000000  3.504909e+06   
+75%          2023.0       4.000000      41.000000  4.115804e+06   
+max          2023.0       5.000000      53.000000  5.300108e+06   
+
+          IN_CAPITAL    TP_DIMENSAO  TP_ORGANIZACAO_ACADEMICA        TP_REDE  \
+count  671610.000000  671610.000000             671610.000000  671610.000000   
+mean        0.089138       1.964213                  1.583514       1.971263   
+std         0.337736       0.265351                  0.583559       0.167066   
+min        -1.000000       1.000000                  1.000000       1.000000   
+25%         0.000000       2.000000                  1.000000       2.000000   
+50%         0.000000       2.000000                  2.000000       2.000000   
+75%         0.000000       2.000000                  2.000000       2.000000   
+max         1.000000       4.000000                  5.000000       2.000000   
+
+       TP_CATEGORIA_ADMINISTRATIVA  IN_COMUNITARIA  ...  QT_MAT_APOIO_SOCIAL  \
+count                671610.000000   671610.000000  ...        671610.000000   
+mean                      4.024956        0.021250  ...             0.842888   
+std                       0.533514        0.144218  ...            14.558964   
+min                       1.000000        0.000000  ...             0.000000   
+25%                       4.000000        0.000000  ...             0.000000   
+50%                       4.000000        0.000000  ...             0.000000   
+75%                       4.000000        0.000000  ...             0.000000   
+max                       7.000000        1.000000  ...          2729.000000   
+
+       QT_CONC_APOIO_SOCIAL  QT_ATIV_EXTRACURRICULAR  \
+count         671610.000000            671610.000000   
+mean               0.109095                 2.648927   
+std                2.117388                34.900463   
+min                0.000000                 0.000000   
+25%                0.000000                 0.000000   
+50%                0.000000                 0.000000   
+75%                0.000000                 0.000000   
+max              532.000000             11429.000000   
+
+       QT_ING_ATIV_EXTRACURRICULAR  QT_MAT_ATIV_EXTRACURRICULAR  \
+count                671610.000000                671610.000000   
+mean                      0.650503                     2.326551   
+std                      12.335970                    32.174324   
+min                       0.000000                     0.000000   
+25%                       0.000000                     0.000000   
+50%                       0.000000                     0.000000   
+75%                       0.000000                     0.000000   
+max                    5709.000000                 11392.000000   
+
+       QT_CONC_ATIV_EXTRACURRICULAR  QT_MOB_ACADEMICA  QT_ING_MOB_ACADEMICA  \
+count                 671610.000000     671610.000000         671610.000000   
+mean                       0.382082          0.014328              0.001316   
+std                        5.954776          1.376798              0.260086   
+min                        0.000000          0.000000              0.000000   
+25%                        0.000000          0.000000              0.000000   
+50%                        0.000000          0.000000              0.000000   
+75%                        0.000000          0.000000              0.000000   
+max                     1177.000000        536.000000            119.000000   
+
+       QT_MAT_MOB_ACADEMICA  QT_CONC_MOB_ACADEMICA  
+count         671610.000000          671610.000000  
+mean               0.012747               0.001700  
+std                1.159308               0.202992  
+min                0.000000               0.000000  
+25%                0.000000               0.000000  
+50%                0.000000               0.000000  
+75%                0.000000               0.000000  
+max              475.000000              82.000000  
+
+[8 rows x 192 columns]
+
+Descrição das variáveis categóricas:
+
+Coluna: NO_REGIAO
+NO_REGIAO
+Sudeste         270858
+Sul             147010
+Nordeste        132475
+Centro-Oeste     56729
+Norte            53499
+Desconhecido     11039
+Name: count, dtype: int64
+
+Coluna: NO_UF
+NO_UF
+São Paulo              141697
+Minas Gerais            74705
+Paraná                  56970
+Rio Grande do Sul       52567
+Rio de Janeiro          40029
+Bahia                   38356
+Santa Catarina          37473
+Pará                    24727
+Goiás                   23030
+Ceará                   21904
+Pernambuco              20234
+Mato Grosso             17022
+Maranhão                15554
+Espírito Santo          14427
+Mato Grosso do Sul      12926
+Desconhecido            11039
+Paraíba                  9532
+Amazonas                 7993
+Piauí                    7810
+Rio Grande do Norte      7376
+Rondônia                 7312
+Alagoas                  6402
+Sergipe                  5307
+Tocantins                5264
+Distrito Federal         3751
+Acre                     3581
+Amapá                    2552
+Roraima                  2070
+Name: count, dtype: int64
+
+Coluna: SG_UF
+SG_UF
+SP              141697
+MG               74705
+PR               56970
+RS               52567
+RJ               40029
+BA               38356
+SC               37473
+PA               24727
+GO               23030
+CE               21904
+PE               20234
+MT               17022
+MA               15554
+ES               14427
+MS               12926
+Desconhecido     11039
+PB                9532
+AM                7993
+PI                7810
+RN                7376
+RO                7312
+AL                6402
+SE                5307
+TO                5264
+DF                3751
+AC                3581
+AP                2552
+RR                2070
+Name: count, dtype: int64
+
+Coluna: NO_MUNICIPIO
+NO_MUNICIPIO
+Desconhecido              11039
+São Paulo                  7101
+Rio de Janeiro             4689
+Belo Horizonte             4060
+Curitiba                   3772
+                          ...  
+Montes Claros de Goiás        1
+Joselândia                    1
+Itanhomi                      1
+Sátiro Dias                   1
+Estação                       1
+Name: count, Length: 3383, dtype: int64
+
+Coluna: NO_CURSO
+NO_CURSO
+Pedagogia                                          20282
+Administração                                      18918
+Educação Física                                    18299
+Ciências Contábeis                                 15761
+Gestão De Recursos Humanos                         14862
+                                                   ...  
+Comunicação Em Mídias Digitais                         1
+Comunicação Das Artes Do Corpo                         1
+Comunicação - Produção Em Comunicação E Cultura        1
+Computação Gráfica                                     1
+Tradutor Em Inglês                                     1
+Name: count, Length: 1425, dtype: int64
+
+Coluna: NO_CINE_ROTULO
+NO_CINE_ROTULO
+Pedagogia                       20450
+Sistemas de informação          19223
+Administração                   18926
+Marketing                       17542
+Gestão de pessoas               16832
+                                ...  
+Engenharia de nanotecnologia        1
+Engenharia nuclear                  1
+Redes de telecomunicações           1
+Economia doméstica                  1
+Rochas ornamentais                  1
+Name: count, Length: 354, dtype: int64
+
+Coluna: CO_CINE_ROTULO
+CO_CINE_ROTULO
+"0113P01"    20450
+"0615S02"    19223
+"0413A01"    18926
+"0414M01"    17542
+"0413G07"    16832
+             ...  
+"0811F01"        1
+"0214F01"        1
+"0821S01"        1
+"0114C04"        1
+"1011E01"        1
+Name: count, Length: 354, dtype: int64
+
+Coluna: NO_CINE_AREA_GERAL
+NO_CINE_AREA_GERAL
+Negócios, administração e direito                             200991
+Educação                                                      138555
+Saúde e bem-estar                                              72040
+Computação e Tecnologias da Informação e Comunicação (TIC)     67325
+Engenharia, produção e construção                              59681
+Serviços                                                       46927
+Artes e humanidades                                            37455
+Ciências sociais, comunicação e informação                     29344
+Ciências naturais, matemática e estatística                     9336
+Agricultura, silvicultura, pesca e veterinária                  8242
+Programas básicos                                               1714
+Name: count, dtype: int64
+
+Coluna: NO_CINE_AREA_ESPECIFICA
+NO_CINE_AREA_ESPECIFICA
+Negócios e administração                                                                                     188788
+Educação                                                                                                     137302
+Computação e Tecnologias da Informação e Comunicação (TIC)                                                    66790
+Saúde                                                                                                         55933
+Engenharia e profissões correlatas                                                                            34539
+Artes                                                                                                         25372
+Serviços de segurança                                                                                         20705
+Serviços pessoais                                                                                             19526
+Ciências sociais e comportamentais                                                                            15777
+Bem-estar                                                                                                     14934
+Arquitetura e construção                                                                                      13019
+Produção e processamento                                                                                      12117
+Direito                                                                                                       11169
+Humanidades (exceto línguas)                                                                                   9949
+Comunicação e informação                                                                                       7667
+Agricultura                                                                                                    7315
+Higiene e serviços de saúde ocupacional                                                                        5331
+Programas abrangendo ciências sociais, comunicação e informação em processo de definição da classificação      5254
+Ciências físicas                                                                                               3917
+Ciências biológicas e correlatas                                                                               2914
+Línguas                                                                                                        2114
+Matemática e estatística                                                                                       1768
+Programas básicos                                                                                              1714
+Serviços de transporte                                                                                         1363
+Programas interdisciplinares abrangendo saúde e bem-estar                                                      1173
+Programas interdisciplinares abrangendo educação                                                               1117
+Programas interdisciplinares abrangendo negócios, administração e direito                                      1034
+Veterinária                                                                                                     804
+Programas interdisciplinares abrangendo ciências naturais, matemática e estatística                             720
+Programas interdisciplinares abrangendo ciências sociais, comunicação e informação                              646
+Programas interdisciplinares abrangendo computação e Tecnologias da Informação e Comunicação (TIC)              535
+Programas abrangendo educação em processo de definição da classificação                                         136
+Silvicultura                                                                                                     72
+Pesca                                                                                                            47
+Programas interdisciplinares abrangendo artes e humanidades                                                      20
+Meio ambiente                                                                                                    17
+Programas interdisciplinares abrangendo engenharia, produção e construção                                         6
+Programas interdisciplinares abrangendo agricultura, silvicultura, pesca e veterinária                            4
+Programas interdisciplinares abrangendo serviços                                                                  2
+Name: count, dtype: int64
+
+Coluna: NO_CINE_AREA_DETALHADA
+NO_CINE_AREA_DETALHADA
+Gestão e administração                                          112491
+Formação de professores em áreas específicas (exceto Letras)     79214
+Promoção, prevenção, terapia e reabilitação                      26530
+Marketing e propaganda                                           26331
+Formação de professores sem áreas específicas                    25941
+                                                                 ...  
+Horticultura                                                         4
+Programas interdisciplinares abrangendo serviços                     2
+Formação de professores de educação infantil                         2
+Artesanato                                                           1
+Serviços domésticos                                                  1
+Name: count, Length: 91, dtype: int64
