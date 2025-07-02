@@ -1,0 +1,104 @@
+ATIVIDADE NAT
+--------------------------------------------------------------------------------------------
+
+1.
+
+IP do cliente (origem): 192.168.10.11
+
+Porta de origem (do cliente): 53924
+
+IP de destino (servidor): 138.76.29.8
+
+Porta de destino (do servidor): 80 (padrão HTTP)
+
+
+--------------------------------------------------------------------------------------------
+2. 
+
+A mensagem HTTP 200 OK aparece no arquivo inside.txt no tempo 0.030672101
+
+--------------------------------------------------------------------------------------------
+3.
+
+IP de origem: 138.76.29.8
+
+IP de destino: 192.168.10.11
+
+Porta de origem (servidor): 80
+
+Porta de destino (cliente): 53924
+
+-----------------------------------------------------------------------------------------------
+4.
+
+A requisição HTTP GET aparece no tempo 0.027356291.
+
+-----------------------------------------------------------------------------------------------
+5.
+
+IP de origem: 10.0.1.254
+
+IP de destino: 138.76.29.8
+
+Porta de origem: 53924
+
+Porta de destino: 80
+
+-----------------------------------------------------------------------------------------------
+6.
+
+    Comparando com a resposta da pergunta 1, somente o IP de origem foi alterado
+
+    IP de origem mudou: de 192.168.10.11 para 10.0.1.254
+
+    O IP de destino, porta de origem e porta de destino permaneceram o mesmo
+
+-----------------------------------------------------------------------------------------------
+7.
+
+Não. A mensagem HTTP GET continua a mesma. O NAT não altera o conteúdo da camada de aplicação
+(como o HTTP), apenas os cabeçalhos IP e TCP.
+
+-----------------------------------------------------------------------------------------------
+8.
+
+Entre os campos do datagrama IP que carrega a solicitação HTTP GET, o único que é alterado ao 
+passar do lado interno para o lado externo do roteador NAT é o campo Checksum. Isso acontece 
+porque o checksum é recalculado sempre que há alteração nos campos do cabeçalho IP, como o 
+endereço IP de origem, que foi modificado pelo NAT. Os outros campos — Versão, Comprimento do 
+Cabeçalho e Flags — permanecem inalterados, pois não são afetados pela tradução feita pelo NAT.
+
+-----------------------------------------------------------------------------------------------
+9.
+
+A mensagem HTTP 200 OK aparece no tempo 0.030625966
+
+--------------------------------------------------------------------------------------------
+10.
+
+Endereço IP de origem: 138.76.29.8
+
+Endereço IP de destino: 10.0.1.254
+
+Porta TCP de origem: 80
+
+Porta TCP de destino: 53924
+
+--------------------------------------------------------------------------------------------
+11.
+
+Quando o roteador NAT recebe a resposta do servidor (138.76.29.8) com destino ao IP externo 
+do NAT (10.0.1.254), ele realiza a tradução reversa. Ele substitui o IP de destino pelo IP 
+original do cliente interno e mantém as portas conforme o mapeamento da conexão.
+
+Portanto, o datagrama que é encaminhado do NAT para o cliente tem os seguintes campos:
+
+    Endereço IP de origem: 138.76.29.8
+
+    Endereço IP de destino: 192.168.10.11
+
+    Porta TCP de origem: 80
+
+    Porta TCP de destino: 53924
+
+--------------------------------------------------------------------------------------------

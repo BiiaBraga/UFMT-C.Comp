@@ -1,0 +1,42 @@
+ATIVIDADE 1
+
+A. Ambos pacotes utilizam UDP, como indicado no campo Protocol: UDP (17). Isso ocorre, pois o DNS usa UDP por padrão para 
+consultas por ser mais rápido e eficiente.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+B. A porta de destino da mensagem DNS de consulta (pacote 525) é 53 
+   A porta de origem da mensagem DNS de resposta (pacote 527) é 53.
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+C. A mensagem DNS de consulta é enviada para o endereço 10.1.17.1. Esse endereço não é o mesmo endereço localizado 
+em /etc/resolv.conf, que no caso é o 127.0.0.53
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+D. A principal diferença está no campo Flags:
+
+    Consulta (pacote 525): Flags: 0x0100
+        Indica que é uma consulta padrão (Response: Message is a query).
+        Recursion desired (bit ativado) → o servidor deve procurar a resposta se não souber.
+    Resposta (pacote 527): Flags: 0x8180
+        Indica que é uma resposta (Response: Message is a response).
+        O bit de resposta válida (Recursion Available) está ativado.
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+E. O tipo da consulta é A (1), que significa que o cliente quer o endereço IPv4 do domínio solicitado (static.ietf.org).
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+F. Não. O campo Answer RRs: 0 indica que não há respostas na consulta.
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+G. A mensagem de resposta contém duas respostas:
+    104.16.44.99
+    104.16.45.99
+Esses são os endereços IP associados ao domínio static.ietf.org.
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+H. Sim, pois há imagens hospedadas em outros domínios e isso exige novas consultas DNS.

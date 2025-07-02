@@ -1,0 +1,96 @@
+1. 
+
+Informações do Pacote n°6:
+    Tempo: 0.072482224 segundos
+    Fonte: 10.1.46.146
+    Destino: 255.255.255.255 (broadcast)
+    Protocólo: UDP
+    Comprimento: 74 bytes
+
+Detalhes da Camada de Aplicação:
+    Payload: A análise dos dados no pacote mostra que a parte de aplicação está utilizando a string "STR_BCAST", seguida de informações adicionais, como "RQ1.0.0" e "d1".
+
+Campos do Cabeçalho UDP: 4 campos.
+    Porta de Origem: 53121
+    Porta de Destino: 22222
+    Comprimento: 28
+    CheckSum: unverified (visto no wireshark)
+
+    Info
+    53121 → 22222 Len=28
+ 
+
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+2. Qual o comprimento de cada campo do cabeçalho UDP?
+
+O cabeçalho UDP tem 4 campos principais, cada um com o seguinte comprimento:
+
+    Porta de Origem (Source Port): 16 bits (2 bytes)
+    Porta de Destino (Destination Port): 16 bits (2 bytes)
+    Comprimento (Length): 16 bits (2 bytes)
+    Checksum: 16 bits (2 bytes)
+
+Total do cabeçalho UDP: 8 bytes (64 bits)
+
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+3. 
+
+O campo Length no cabeçalho UDP se refere ao comprimento total do segmento UDP, ou seja:
+
+    Comprimento do cabeçalho UDP + Comprimento do payload.
+
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+4. Qual é o número máximo de bytes que pode ser incluído no payload de um segmento UDP?
+
+O comprimento máximo de um pacote UDP é limitado pelo tamanho do campo Length no cabeçalho UDP, que pode ter um valor de até 65535 bytes (16 bits).
+
+Portanto, o número máximo de bytes para o payload UDP é:
+
+    65535 bytes (comprimento total) - 8 bytes (comprimento do cabeçalho UDP) = 65527 bytes
+
+Ou seja, 65527 bytes é o máximo que pode ser transportado no payload de um segmento UDP.
+
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+5. 
+
+As portas UDP são números de 16 bits, o que significa que o valor máximo que pode ser atribuído a uma porta de origem ou destino é 65535.
+
+Então, 65535 é a maior porta de origem possível.
+
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+6. 
+
+O número de protocolo para o UDP no cabeçalho IP é 17.
+
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+7. 
+
+Internet Protocol Version 4, Src: 10.1.17.109, Dst: 10.1.17.1
+    Source Port: 54990
+    Destination Port: 53
+
+Internet Protocol Version 4, Src: 10.1.17.1, Dst: 10.1.17.109
+    Source Port: 53
+    Destination Port: 54990
+
+
+A porta de origem do pacote enviado pelo meu host é a porta de destino da resposta.
+A porta de destino do pacote enviado pelo meu host é a porta de origem da resposta.
+

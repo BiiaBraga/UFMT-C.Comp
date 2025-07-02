@@ -1,0 +1,24 @@
+    1. O endereço IP da minha máquina é 10.1.17.73.
+
+    2. O campo Protocol indica que o número do protocolo da camada superior é 1, que corresponde ao ICMP.
+
+    3. O campo Header Length indica 20 bytes.
+
+    4. O campo Total Length indica 1500 bytes para o datagrama inteiro. Como o cabeçalho IP tem 20 bytes, o payload é:
+        1500 - 20 = 1480 bytes.
+
+    5. Sim, o datagrama está fragmentado. Isso pode ser identificado tanto pela mensagem "Fragmented IP protocol" na coluna Info no Wireshark, quanto pelos seguintes campos:
+            O campo Flags tem o bit More Fragments (MF) ativado (001).
+            O campo Fragment Offset é 0, indicando que este é o primeiro fragmento.
+
+    6.  O traceroute foi executado com pacotes de 2000 bytes, mas o MTU padrão do Ethernet é 1500 bytes. Isso significa que o datagrama IP não pode ser enviado inteiro em um único quadro Ethernet e precisa ser fragmentado.
+	Nesse caso ele foi fragmentado em 2 partes. O primeiro fragmento tem 1500 bytes, dos quais 20 bytes correspondem ao cabeçalho IP e 1480 bytes ao payload. O segundo fragmento contém os 500 bytes restantes do payload 
+	mais um novo cabeçalho IP de 20 bytes, totalizando 520 bytes. No Wireshark, quando um datagrama IP é fragmentado, ele exibe a mensagem "Fragmented IP protocol" na coluna Info. Se o traceroute fosse executado com um 
+	tamanho de pacote menor que 1500 bytes (por exemplo, traceroute -I one.one.one.one 1400), o pacote caberia dentro de um único quadro Ethernet, e não haveria fragmentação.
+
+    7.  Os campos do protocolo IP que sempre mudam entre os datagramas do traceroute são:
+	Identification (ID): cada datagrama recebe um número único para remontagem de fragmentos.
+    	Time to Live (TTL): aumenta a cada salto para mapear a rota.
+	Header Checksum: recalculado a cada pacote pois depende do cabeçalho.
+	
+	O campo Identification aumenta sequencialmente.

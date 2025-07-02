@@ -1,0 +1,213 @@
+No.     Time           Source                Destination           Protocol Length Info
+    525 4.951504871    10.1.17.73            10.1.17.1             DNS      86     Standard query 0x5c30 A static.ietf.org OPT
+
+Frame 525: 86 bytes on wire (688 bits), 86 bytes captured (688 bits) on interface enp2s0f1, id 0
+    Section number: 1
+    Interface id: 0 (enp2s0f1)
+        Interface name: enp2s0f1
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Mar 12, 2025 13:55:58.877720605 -03
+    UTC Arrival Time: Mar 12, 2025 16:55:58.877720605 UTC
+    Epoch Arrival Time: 1741798558.877720605
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.005468145 seconds]
+    [Time delta from previous displayed frame: 0.005468145 seconds]
+    [Time since reference or first frame: 4.951504871 seconds]
+    Frame Number: 525
+    Frame Length: 86 bytes (688 bits)
+    Capture Length: 86 bytes (688 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:udp:dns]
+    [Coloring Rule Name: UDP]
+    [Coloring Rule String: udp]
+Ethernet II, Src: ASRockIncorp_17:a9:da (a8:a1:59:17:a9:da), Dst: Ubiquiti_10:04:eb (ac:8b:a9:10:04:eb)
+    Destination: Ubiquiti_10:04:eb (ac:8b:a9:10:04:eb)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ASRockIncorp_17:a9:da (a8:a1:59:17:a9:da)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+    [Stream index: 143]
+Internet Protocol Version 4, Src: 10.1.17.73, Dst: 10.1.17.1
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 72
+    Identification: 0xb6f3 (46835)
+    000. .... = Flags: 0x0
+        0... .... = Reserved bit: Not set
+        .0.. .... = Don't fragment: Not set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0x8d66 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.1.17.73
+    Destination Address: 10.1.17.1
+    [Stream index: 70]
+User Datagram Protocol, Src Port: 53692, Dst Port: 53
+    Source Port: 53692
+    Destination Port: 53
+    Length: 52
+    Checksum: 0x3691 [unverified]
+    [Checksum Status: Unverified]
+    [Stream index: 128]
+    [Stream Packet Number: 1]
+    [Timestamps]
+        [Time since first frame: 0.000000000 seconds]
+        [Time since previous frame: 0.000000000 seconds]
+    UDP payload (44 bytes)
+Domain Name System (query)
+    Transaction ID: 0x5c30
+    Flags: 0x0100 Standard query
+        0... .... .... .... = Response: Message is a query
+        .000 0... .... .... = Opcode: Standard query (0)
+        .... ..0. .... .... = Truncated: Message is not truncated
+        .... ...1 .... .... = Recursion desired: Do query recursively
+        .... .... .0.. .... = Z: reserved (0)
+        .... .... ...0 .... = Non-authenticated data: Unacceptable
+    Questions: 1
+    Answer RRs: 0
+    Authority RRs: 0
+    Additional RRs: 1
+    Queries
+        static.ietf.org: type A, class IN
+            Name: static.ietf.org
+            [Name Length: 15]
+            [Label Count: 3]
+            Type: A (1) (Host Address)
+            Class: IN (0x0001)
+    Additional records
+        <Root>: type OPT
+            Name: <Root>
+            Type: OPT (41) 
+            UDP payload size: 1472
+            Higher bits in extended RCODE: 0x00
+            EDNS0 version: 0
+            Z: 0x0000
+                0... .... .... .... = DO bit: Cannot handle DNSSEC security RRs
+                .000 0000 0000 0000 = Reserved: 0x0000
+            Data length: 0
+    [Response In: 527]
+
+No.     Time           Source                Destination           Protocol Length Info
+    527 4.952178746    10.1.17.1             10.1.17.73            DNS      118    Standard query response 0x5c30 A static.ietf.org A 104.16.44.99 A 104.16.45.99 OPT
+
+Frame 527: 118 bytes on wire (944 bits), 118 bytes captured (944 bits) on interface enp2s0f1, id 0
+    Section number: 1
+    Interface id: 0 (enp2s0f1)
+        Interface name: enp2s0f1
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Mar 12, 2025 13:55:58.878394480 -03
+    UTC Arrival Time: Mar 12, 2025 16:55:58.878394480 UTC
+    Epoch Arrival Time: 1741798558.878394480
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.000495852 seconds]
+    [Time delta from previous displayed frame: 0.000495852 seconds]
+    [Time since reference or first frame: 4.952178746 seconds]
+    Frame Number: 527
+    Frame Length: 118 bytes (944 bits)
+    Capture Length: 118 bytes (944 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:udp:dns]
+    [Coloring Rule Name: UDP]
+    [Coloring Rule String: udp]
+Ethernet II, Src: Ubiquiti_10:04:eb (ac:8b:a9:10:04:eb), Dst: ASRockIncorp_17:a9:da (a8:a1:59:17:a9:da)
+    Destination: ASRockIncorp_17:a9:da (a8:a1:59:17:a9:da)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: Ubiquiti_10:04:eb (ac:8b:a9:10:04:eb)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+    [Stream index: 143]
+Internet Protocol Version 4, Src: 10.1.17.1, Dst: 10.1.17.73
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 104
+    Identification: 0x6940 (26944)
+    010. .... = Flags: 0x2, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0x9af9 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.1.17.1
+    Destination Address: 10.1.17.73
+    [Stream index: 70]
+User Datagram Protocol, Src Port: 53, Dst Port: 53692
+    Source Port: 53
+    Destination Port: 53692
+    Length: 84
+    Checksum: 0x91cb [unverified]
+    [Checksum Status: Unverified]
+    [Stream index: 128]
+    [Stream Packet Number: 2]
+    [Timestamps]
+        [Time since first frame: 0.000673875 seconds]
+        [Time since previous frame: 0.000673875 seconds]
+    UDP payload (76 bytes)
+Domain Name System (response)
+    Transaction ID: 0x5c30
+    Flags: 0x8180 Standard query response, No error
+        1... .... .... .... = Response: Message is a response
+        .000 0... .... .... = Opcode: Standard query (0)
+        .... .0.. .... .... = Authoritative: Server is not an authority for domain
+        .... ..0. .... .... = Truncated: Message is not truncated
+        .... ...1 .... .... = Recursion desired: Do query recursively
+        .... .... 1... .... = Recursion available: Server can do recursive queries
+        .... .... .0.. .... = Z: reserved (0)
+        .... .... ..0. .... = Answer authenticated: Answer/authority portion was not authenticated by the server
+        .... .... ...0 .... = Non-authenticated data: Unacceptable
+        .... .... .... 0000 = Reply code: No error (0)
+    Questions: 1
+    Answer RRs: 2
+    Authority RRs: 0
+    Additional RRs: 1
+    Queries
+        static.ietf.org: type A, class IN
+            Name: static.ietf.org
+            [Name Length: 15]
+            [Label Count: 3]
+            Type: A (1) (Host Address)
+            Class: IN (0x0001)
+    Answers
+        static.ietf.org: type A, class IN, addr 104.16.44.99
+            Name: static.ietf.org
+            Type: A (1) (Host Address)
+            Class: IN (0x0001)
+            Time to live: 103 (1 minute, 43 seconds)
+            Data length: 4
+            Address: 104.16.44.99
+        static.ietf.org: type A, class IN, addr 104.16.45.99
+            Name: static.ietf.org
+            Type: A (1) (Host Address)
+            Class: IN (0x0001)
+            Time to live: 103 (1 minute, 43 seconds)
+            Data length: 4
+            Address: 104.16.45.99
+    Additional records
+        <Root>: type OPT
+            Name: <Root>
+            Type: OPT (41) 
+            UDP payload size: 1232
+            Higher bits in extended RCODE: 0x00
+            EDNS0 version: 0
+            Z: 0x0000
+                0... .... .... .... = DO bit: Cannot handle DNSSEC security RRs
+                .000 0000 0000 0000 = Reserved: 0x0000
+            Data length: 0
+    [Request In: 525]
+    [Time: 0.000673875 seconds]

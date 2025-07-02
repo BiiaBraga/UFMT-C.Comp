@@ -1,0 +1,71 @@
+No.     Time           Source                Destination           Protocol Length Info
+    512 10.191569129   10.1.17.109           10.1.17.1             DNS      82     Standard query 0xd894 A youtube.com OPT
+
+Frame 512: 82 bytes on wire (656 bits), 82 bytes captured (656 bits) on interface enp2s0f1, id 0
+Ethernet II, Src: ASRockIncorp_17:a9:45 (a8:a1:59:17:a9:45), Dst: Ubiquiti_10:04:eb (ac:8b:a9:10:04:eb)
+    Destination: Ubiquiti_10:04:eb (ac:8b:a9:10:04:eb)
+    Source: ASRockIncorp_17:a9:45 (a8:a1:59:17:a9:45)
+    Type: IPv4 (0x0800)
+    [Stream index: 66]
+Internet Protocol Version 4, Src: 10.1.17.109, Dst: 10.1.17.1
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 68
+    Identification: 0x492d (18733)
+    000. .... = Flags: 0x0
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0xfb0c [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.1.17.109
+    Destination Address: 10.1.17.1
+    [Stream index: 39]
+User Datagram Protocol, Src Port: 54990, Dst Port: 53
+    Source Port: 54990
+    Destination Port: 53
+    Length: 48
+    Checksum: 0x36b1 [unverified]
+    [Checksum Status: Unverified]
+    [Stream index: 117]
+    [Stream Packet Number: 1]
+    [Timestamps]
+    UDP payload (40 bytes)
+Domain Name System (query)
+
+No.     Time           Source                Destination           Protocol Length Info
+    513 10.192023263   10.1.17.1             10.1.17.109           DNS      98     Standard query response 0xd894 A youtube.com A 172.217.30.14 OPT
+
+Frame 513: 98 bytes on wire (784 bits), 98 bytes captured (784 bits) on interface enp2s0f1, id 0
+Ethernet II, Src: Ubiquiti_10:04:eb (ac:8b:a9:10:04:eb), Dst: ASRockIncorp_17:a9:45 (a8:a1:59:17:a9:45)
+    Destination: ASRockIncorp_17:a9:45 (a8:a1:59:17:a9:45)
+    Source: Ubiquiti_10:04:eb (ac:8b:a9:10:04:eb)
+    Type: IPv4 (0x0800)
+    [Stream index: 66]
+Internet Protocol Version 4, Src: 10.1.17.1, Dst: 10.1.17.109
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+    Total Length: 84
+    Identification: 0x5ffb (24571)
+    010. .... = Flags: 0x2, Don't fragment
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0xa42e [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.1.17.1
+    Destination Address: 10.1.17.109
+    [Stream index: 39]
+User Datagram Protocol, Src Port: 53, Dst Port: 54990
+    Source Port: 53
+    Destination Port: 54990
+    Length: 64
+    Checksum: 0xc6c3 [unverified]
+    [Checksum Status: Unverified]
+    [Stream index: 117]
+    [Stream Packet Number: 2]
+    [Timestamps]
+    UDP payload (56 bytes)
+Domain Name System (response)

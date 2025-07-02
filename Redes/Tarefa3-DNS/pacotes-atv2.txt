@@ -1,0 +1,255 @@
+No.     Time           Source                Destination           Protocol Length Info
+    178 1.877525643    10.1.17.73            10.1.17.1             DNS      78     Standard query 0xde5d NS mit.edu OPT
+
+Frame 178: 78 bytes on wire (624 bits), 78 bytes captured (624 bits) on interface enp2s0f1, id 0
+    Section number: 1
+    Interface id: 0 (enp2s0f1)
+        Interface name: enp2s0f1
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Mar 12, 2025 14:48:32.622939347 -03
+    UTC Arrival Time: Mar 12, 2025 17:48:32.622939347 UTC
+    Epoch Arrival Time: 1741801712.622939347
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.036137967 seconds]
+    [Time delta from previous displayed frame: 0.000000000 seconds]
+    [Time since reference or first frame: 1.877525643 seconds]
+    Frame Number: 178
+    Frame Length: 78 bytes (624 bits)
+    Capture Length: 78 bytes (624 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:udp:dns]
+    [Coloring Rule Name: UDP]
+    [Coloring Rule String: udp]
+Ethernet II, Src: ASRockIncorp_17:a9:da (a8:a1:59:17:a9:da), Dst: Ubiquiti_10:04:eb (ac:8b:a9:10:04:eb)
+    Destination: Ubiquiti_10:04:eb (ac:8b:a9:10:04:eb)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: ASRockIncorp_17:a9:da (a8:a1:59:17:a9:da)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+    [Stream index: 69]
+Internet Protocol Version 4, Src: 10.1.17.73, Dst: 10.1.17.1
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 64
+    Identification: 0x68cd (26829)
+    000. .... = Flags: 0x0
+        0... .... = Reserved bit: Not set
+        .0.. .... = Don't fragment: Not set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0xdb94 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.1.17.73
+    Destination Address: 10.1.17.1
+    [Stream index: 32]
+User Datagram Protocol, Src Port: 33570, Dst Port: 53
+    Source Port: 33570
+    Destination Port: 53
+    Length: 44
+    Checksum: 0x3689 [unverified]
+    [Checksum Status: Unverified]
+    [Stream index: 46]
+    [Stream Packet Number: 1]
+    [Timestamps]
+        [Time since first frame: 0.000000000 seconds]
+        [Time since previous frame: 0.000000000 seconds]
+    UDP payload (36 bytes)
+Domain Name System (query)
+    Transaction ID: 0xde5d
+    Flags: 0x0100 Standard query
+        0... .... .... .... = Response: Message is a query
+        .000 0... .... .... = Opcode: Standard query (0)
+        .... ..0. .... .... = Truncated: Message is not truncated
+        .... ...1 .... .... = Recursion desired: Do query recursively
+        .... .... .0.. .... = Z: reserved (0)
+        .... .... ...0 .... = Non-authenticated data: Unacceptable
+    Questions: 1
+    Answer RRs: 0
+    Authority RRs: 0
+    Additional RRs: 1
+    Queries
+        mit.edu: type NS, class IN
+            Name: mit.edu
+            [Name Length: 7]
+            [Label Count: 2]
+            Type: NS (2) (authoritative Name Server)
+            Class: IN (0x0001)
+    Additional records
+        <Root>: type OPT
+            Name: <Root>
+            Type: OPT (41) 
+            UDP payload size: 1472
+            Higher bits in extended RCODE: 0x00
+            EDNS0 version: 0
+            Z: 0x0000
+                0... .... .... .... = DO bit: Cannot handle DNSSEC security RRs
+                .000 0000 0000 0000 = Reserved: 0x0000
+            Data length: 0
+    [Response In: 179]
+
+No.     Time           Source                Destination           Protocol Length Info
+    179 1.896450153    10.1.17.1             10.1.17.73            DNS      245    Standard query response 0xde5d NS mit.edu NS asia1.akam.net NS usw2.akam.net NS ns1-173.akam.net NS asia2.akam.net NS ns1-37.akam.net NS use5.akam.net NS eur5.akam.net NS use2.akam.net OPT
+
+Frame 179: 245 bytes on wire (1960 bits), 245 bytes captured (1960 bits) on interface enp2s0f1, id 0
+    Section number: 1
+    Interface id: 0 (enp2s0f1)
+        Interface name: enp2s0f1
+    Encapsulation type: Ethernet (1)
+    Arrival Time: Mar 12, 2025 14:48:32.641863857 -03
+    UTC Arrival Time: Mar 12, 2025 17:48:32.641863857 UTC
+    Epoch Arrival Time: 1741801712.641863857
+    [Time shift for this packet: 0.000000000 seconds]
+    [Time delta from previous captured frame: 0.018924510 seconds]
+    [Time delta from previous displayed frame: 0.018924510 seconds]
+    [Time since reference or first frame: 1.896450153 seconds]
+    Frame Number: 179
+    Frame Length: 245 bytes (1960 bits)
+    Capture Length: 245 bytes (1960 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+    [Protocols in frame: eth:ethertype:ip:udp:dns]
+    [Coloring Rule Name: UDP]
+    [Coloring Rule String: udp]
+Ethernet II, Src: Ubiquiti_10:04:eb (ac:8b:a9:10:04:eb), Dst: ASRockIncorp_17:a9:da (a8:a1:59:17:a9:da)
+    Destination: ASRockIncorp_17:a9:da (a8:a1:59:17:a9:da)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Source: Ubiquiti_10:04:eb (ac:8b:a9:10:04:eb)
+        .... ..0. .... .... .... .... = LG bit: Globally unique address (factory default)
+        .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
+    Type: IPv4 (0x0800)
+    [Stream index: 69]
+Internet Protocol Version 4, Src: 10.1.17.1, Dst: 10.1.17.73
+    0100 .... = Version: 4
+    .... 0101 = Header Length: 20 bytes (5)
+    Differentiated Services Field: 0x00 (DSCP: CS0, ECN: Not-ECT)
+        0000 00.. = Differentiated Services Codepoint: Default (0)
+        .... ..00 = Explicit Congestion Notification: Not ECN-Capable Transport (0)
+    Total Length: 231
+    Identification: 0x4184 (16772)
+    010. .... = Flags: 0x2, Don't fragment
+        0... .... = Reserved bit: Not set
+        .1.. .... = Don't fragment: Set
+        ..0. .... = More fragments: Not set
+    ...0 0000 0000 0000 = Fragment Offset: 0
+    Time to Live: 64
+    Protocol: UDP (17)
+    Header Checksum: 0xc236 [validation disabled]
+    [Header checksum status: Unverified]
+    Source Address: 10.1.17.1
+    Destination Address: 10.1.17.73
+    [Stream index: 32]
+User Datagram Protocol, Src Port: 53, Dst Port: 33570
+    Source Port: 53
+    Destination Port: 33570
+    Length: 211
+    Checksum: 0xfca1 [unverified]
+    [Checksum Status: Unverified]
+    [Stream index: 46]
+    [Stream Packet Number: 2]
+    [Timestamps]
+        [Time since first frame: 0.018924510 seconds]
+        [Time since previous frame: 0.018924510 seconds]
+    UDP payload (203 bytes)
+Domain Name System (response)
+    Transaction ID: 0xde5d
+    Flags: 0x8180 Standard query response, No error
+        1... .... .... .... = Response: Message is a response
+        .000 0... .... .... = Opcode: Standard query (0)
+        .... .0.. .... .... = Authoritative: Server is not an authority for domain
+        .... ..0. .... .... = Truncated: Message is not truncated
+        .... ...1 .... .... = Recursion desired: Do query recursively
+        .... .... 1... .... = Recursion available: Server can do recursive queries
+        .... .... .0.. .... = Z: reserved (0)
+        .... .... ..0. .... = Answer authenticated: Answer/authority portion was not authenticated by the server
+        .... .... ...0 .... = Non-authenticated data: Unacceptable
+        .... .... .... 0000 = Reply code: No error (0)
+    Questions: 1
+    Answer RRs: 8
+    Authority RRs: 0
+    Additional RRs: 1
+    Queries
+        mit.edu: type NS, class IN
+            Name: mit.edu
+            [Name Length: 7]
+            [Label Count: 2]
+            Type: NS (2) (authoritative Name Server)
+            Class: IN (0x0001)
+    Answers
+        mit.edu: type NS, class IN, ns asia1.akam.net
+            Name: mit.edu
+            Type: NS (2) (authoritative Name Server)
+            Class: IN (0x0001)
+            Time to live: 1489 (24 minutes, 49 seconds)
+            Data length: 16
+            Name Server: asia1.akam.net
+        mit.edu: type NS, class IN, ns usw2.akam.net
+            Name: mit.edu
+            Type: NS (2) (authoritative Name Server)
+            Class: IN (0x0001)
+            Time to live: 1489 (24 minutes, 49 seconds)
+            Data length: 7
+            Name Server: usw2.akam.net
+        mit.edu: type NS, class IN, ns ns1-173.akam.net
+            Name: mit.edu
+            Type: NS (2) (authoritative Name Server)
+            Class: IN (0x0001)
+            Time to live: 1489 (24 minutes, 49 seconds)
+            Data length: 10
+            Name Server: ns1-173.akam.net
+        mit.edu: type NS, class IN, ns asia2.akam.net
+            Name: mit.edu
+            Type: NS (2) (authoritative Name Server)
+            Class: IN (0x0001)
+            Time to live: 1489 (24 minutes, 49 seconds)
+            Data length: 8
+            Name Server: asia2.akam.net
+        mit.edu: type NS, class IN, ns ns1-37.akam.net
+            Name: mit.edu
+            Type: NS (2) (authoritative Name Server)
+            Class: IN (0x0001)
+            Time to live: 1489 (24 minutes, 49 seconds)
+            Data length: 9
+            Name Server: ns1-37.akam.net
+        mit.edu: type NS, class IN, ns use5.akam.net
+            Name: mit.edu
+            Type: NS (2) (authoritative Name Server)
+            Class: IN (0x0001)
+            Time to live: 1489 (24 minutes, 49 seconds)
+            Data length: 7
+            Name Server: use5.akam.net
+        mit.edu: type NS, class IN, ns eur5.akam.net
+            Name: mit.edu
+            Type: NS (2) (authoritative Name Server)
+            Class: IN (0x0001)
+            Time to live: 1489 (24 minutes, 49 seconds)
+            Data length: 7
+            Name Server: eur5.akam.net
+        mit.edu: type NS, class IN, ns use2.akam.net
+            Name: mit.edu
+            Type: NS (2) (authoritative Name Server)
+            Class: IN (0x0001)
+            Time to live: 1489 (24 minutes, 49 seconds)
+            Data length: 7
+            Name Server: use2.akam.net
+    Additional records
+        <Root>: type OPT
+            Name: <Root>
+            Type: OPT (41) 
+            UDP payload size: 512
+            Higher bits in extended RCODE: 0x00
+            EDNS0 version: 0
+            Z: 0x0000
+                0... .... .... .... = DO bit: Cannot handle DNSSEC security RRs
+                .000 0000 0000 0000 = Reserved: 0x0000
+            Data length: 0
+    [Request In: 178]
+    [Time: 0.018924510 seconds]
