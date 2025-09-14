@@ -1,0 +1,255 @@
+2025-09-03 12:06:33,542 | INFO  | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\Users\beatr\OneDrive\Documentos\apache-activemq-6.1.7\bin\..\data\kahadb] | org.apache.activemq.broker.BrokerService | main
+2025-09-03 12:06:33,554 | INFO  | Starting Persistence Adapter: KahaDBPersistenceAdapter[C:\Users\beatr\OneDrive\Documentos\apache-activemq-6.1.7\bin\..\data\kahadb] | org.apache.activemq.broker.BrokerService | main
+2025-09-03 12:06:33,588 | INFO  | Starting KahaDBStore | org.apache.activemq.store.kahadb.KahaDBStore | main
+2025-09-03 12:06:33,589 | INFO  | Opening MessageDatabase | org.apache.activemq.store.kahadb.MessageDatabase | main
+2025-09-03 12:06:33,917 | INFO  | Starting Temp Data Store | org.apache.activemq.broker.BrokerService | main
+2025-09-03 12:06:33,919 | INFO  | PListStore:[C:\Users\beatr\OneDrive\Documentos\apache-activemq-6.1.7\bin\..\data\localhost\tmp_storage] started | org.apache.activemq.store.kahadb.plist.PListStoreImpl | main
+2025-09-03 12:06:33,920 | INFO  | Starting Job Scheduler Store | org.apache.activemq.broker.BrokerService | main
+2025-09-03 12:06:33,923 | INFO  | Persistence Adapter successfully started | org.apache.activemq.broker.BrokerService | main
+2025-09-03 12:06:34,104 | INFO  | Apache ActiveMQ 6.1.7 (localhost, ID:DESKTOP-FTU1TL4-61724-1756911993936-0:1) is starting | org.apache.activemq.broker.BrokerService | main
+2025-09-03 12:06:34,142 | INFO  | Listening for connections at: tcp://DESKTOP-FTU1TL4:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-03 12:06:34,143 | INFO  | Connector openwire started | org.apache.activemq.broker.TransportConnector | main
+2025-09-03 12:06:34,156 | INFO  | Listening for connections at: amqp://DESKTOP-FTU1TL4:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-03 12:06:34,157 | INFO  | Connector amqp started | org.apache.activemq.broker.TransportConnector | main
+2025-09-03 12:06:34,162 | INFO  | Listening for connections at: stomp://DESKTOP-FTU1TL4:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-03 12:06:34,163 | INFO  | Connector stomp started | org.apache.activemq.broker.TransportConnector | main
+2025-09-03 12:06:34,177 | INFO  | Listening for connections at: mqtt://DESKTOP-FTU1TL4:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-03 12:06:34,178 | INFO  | Connector mqtt started | org.apache.activemq.broker.TransportConnector | main
+2025-09-03 12:06:34,196 | INFO  | Starting Jetty server | org.apache.activemq.transport.WebTransportServerSupport | main
+2025-09-03 12:06:34,306 | INFO  | Creating Jetty connector | org.apache.activemq.transport.WebTransportServerSupport | main
+2025-09-03 12:06:34,501 | WARN  | ServletContext@o.e.j.s.ServletContextHandler@54e02f6a{/,null,STARTING} has uncovered HTTP methods for the following paths: [/] | org.eclipse.jetty.security.SecurityHandler | main
+2025-09-03 12:06:34,572 | INFO  | Listening for connections at ws://DESKTOP-FTU1TL4:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.ws.WSTransportServer | main
+2025-09-03 12:06:34,572 | INFO  | Connector ws started | org.apache.activemq.broker.TransportConnector | main
+2025-09-03 12:06:34,575 | INFO  | Apache ActiveMQ 6.1.7 (localhost, ID:DESKTOP-FTU1TL4-61724-1756911993936-0:1) started | org.apache.activemq.broker.BrokerService | main
+2025-09-03 12:06:34,575 | INFO  | For help or more information please see: http://activemq.apache.org | org.apache.activemq.broker.BrokerService | main
+2025-09-03 12:06:34,594 | WARN  | Store limit is 102400 mb (current store usage is 0 mb). The data directory: C:\Users\beatr\OneDrive\Documentos\apache-activemq-6.1.7\bin\..\data\kahadb only has 27836 mb of usable space. - resetting to maximum available disk space: 27836 mb | org.apache.activemq.broker.BrokerService | main
+2025-09-03 12:06:34,602 | WARN  | Temporary Store limit is 51200 mb (current store usage is 0 mb). The data directory: C:\Users\beatr\OneDrive\Documentos\apache-activemq-6.1.7\bin\..\data only has 27836 mb of usable space. - resetting to maximum available disk space: 27836 mb | org.apache.activemq.broker.BrokerService | main
+2025-09-03 12:06:36,387 | INFO  | ActiveMQ WebConsole available at http://127.0.0.1:8161/ | org.apache.activemq.web.WebConsoleStarter | main
+2025-09-03 12:06:36,387 | INFO  | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/ | org.apache.activemq.web.WebConsoleStarter | main
+2025-09-03 22:37:43,728 | INFO  | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\Users\beatr\OneDrive\Documentos\apache-activemq-6.1.7\bin\..\data\kahadb] | org.apache.activemq.broker.BrokerService | main
+2025-09-03 22:37:43,736 | INFO  | Starting Persistence Adapter: KahaDBPersistenceAdapter[C:\Users\beatr\OneDrive\Documentos\apache-activemq-6.1.7\bin\..\data\kahadb] | org.apache.activemq.broker.BrokerService | main
+2025-09-03 22:37:43,752 | INFO  | Starting KahaDBStore | org.apache.activemq.store.kahadb.KahaDBStore | main
+2025-09-03 22:37:43,756 | INFO  | Opening MessageDatabase | org.apache.activemq.store.kahadb.MessageDatabase | main
+2025-09-03 22:37:43,796 | INFO  | Page File: C:\Users\beatr\OneDrive\Documentos\apache-activemq-6.1.7\bin\..\data\kahadb\db.data. Recovering pageFile free list due to prior unclean shutdown.. | org.apache.activemq.store.kahadb.disk.page.PageFile | KahaDB Index Free Page Recovery
+2025-09-03 22:37:43,810 | INFO  | KahaDB is version 7 | org.apache.activemq.store.kahadb.MessageDatabase | main
+2025-09-03 22:37:43,810 | INFO  | Page File: C:\Users\beatr\OneDrive\Documentos\apache-activemq-6.1.7\bin\..\data\kahadb\db.data. Recovered pageFile free list of size: 0 | org.apache.activemq.store.kahadb.disk.page.PageFile | KahaDB Index Free Page Recovery
+2025-09-03 22:37:44,042 | INFO  | Starting Temp Data Store | org.apache.activemq.broker.BrokerService | main
+2025-09-03 22:37:44,042 | INFO  | PListStore:[C:\Users\beatr\OneDrive\Documentos\apache-activemq-6.1.7\bin\..\data\localhost\tmp_storage] started | org.apache.activemq.store.kahadb.plist.PListStoreImpl | main
+2025-09-03 22:37:44,042 | INFO  | Starting Job Scheduler Store | org.apache.activemq.broker.BrokerService | main
+2025-09-03 22:37:44,056 | INFO  | Persistence Adapter successfully started | org.apache.activemq.broker.BrokerService | main
+2025-09-03 22:37:44,210 | INFO  | Apache ActiveMQ 6.1.7 (localhost, ID:DESKTOP-FTU1TL4-60250-1756949864058-0:1) is starting | org.apache.activemq.broker.BrokerService | main
+2025-09-03 22:37:44,339 | INFO  | Listening for connections at: tcp://DESKTOP-FTU1TL4:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-03 22:37:44,347 | INFO  | Connector openwire started | org.apache.activemq.broker.TransportConnector | main
+2025-09-03 22:37:44,355 | INFO  | Listening for connections at: amqp://DESKTOP-FTU1TL4:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-03 22:37:44,355 | INFO  | Connector amqp started | org.apache.activemq.broker.TransportConnector | main
+2025-09-03 22:37:44,363 | INFO  | Listening for connections at: stomp://DESKTOP-FTU1TL4:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-03 22:37:44,363 | INFO  | Connector stomp started | org.apache.activemq.broker.TransportConnector | main
+2025-09-03 22:37:44,368 | INFO  | Listening for connections at: mqtt://DESKTOP-FTU1TL4:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-03 22:37:44,376 | INFO  | Connector mqtt started | org.apache.activemq.broker.TransportConnector | main
+2025-09-03 22:37:44,385 | INFO  | Starting Jetty server | org.apache.activemq.transport.WebTransportServerSupport | main
+2025-09-03 22:37:44,458 | INFO  | Creating Jetty connector | org.apache.activemq.transport.WebTransportServerSupport | main
+2025-09-03 22:37:44,636 | WARN  | ServletContext@o.e.j.s.ServletContextHandler@5d97caa4{/,null,STARTING} has uncovered HTTP methods for the following paths: [/] | org.eclipse.jetty.security.SecurityHandler | main
+2025-09-03 22:37:44,728 | INFO  | Listening for connections at ws://DESKTOP-FTU1TL4:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.ws.WSTransportServer | main
+2025-09-03 22:37:44,728 | INFO  | Connector ws started | org.apache.activemq.broker.TransportConnector | main
+2025-09-03 22:37:44,728 | INFO  | Apache ActiveMQ 6.1.7 (localhost, ID:DESKTOP-FTU1TL4-60250-1756949864058-0:1) started | org.apache.activemq.broker.BrokerService | main
+2025-09-03 22:37:44,728 | INFO  | For help or more information please see: http://activemq.apache.org | org.apache.activemq.broker.BrokerService | main
+2025-09-03 22:37:44,745 | WARN  | Store limit is 102400 mb (current store usage is 0 mb). The data directory: C:\Users\beatr\OneDrive\Documentos\apache-activemq-6.1.7\bin\..\data\kahadb only has 36675 mb of usable space. - resetting to maximum available disk space: 36675 mb | org.apache.activemq.broker.BrokerService | main
+2025-09-03 22:37:44,745 | WARN  | Temporary Store limit is 51200 mb (current store usage is 0 mb). The data directory: C:\Users\beatr\OneDrive\Documentos\apache-activemq-6.1.7\bin\..\data only has 36675 mb of usable space. - resetting to maximum available disk space: 36675 mb | org.apache.activemq.broker.BrokerService | main
+2025-09-03 22:37:45,760 | INFO  | ActiveMQ WebConsole available at http://127.0.0.1:8161/ | org.apache.activemq.web.WebConsoleStarter | main
+2025-09-03 22:37:45,773 | INFO  | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/ | org.apache.activemq.web.WebConsoleStarter | main
+2025-09-05 13:42:22,925 | INFO  | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\Users\beatr\OneDrive\Documentos\apache-activemq-6.1.7\bin\..\data\kahadb] | org.apache.activemq.broker.BrokerService | main
+2025-09-05 13:42:22,925 | INFO  | Starting Persistence Adapter: KahaDBPersistenceAdapter[C:\Users\beatr\OneDrive\Documentos\apache-activemq-6.1.7\bin\..\data\kahadb] | org.apache.activemq.broker.BrokerService | main
+2025-09-05 13:42:22,956 | INFO  | Starting KahaDBStore | org.apache.activemq.store.kahadb.KahaDBStore | main
+2025-09-05 13:42:22,956 | INFO  | Opening MessageDatabase | org.apache.activemq.store.kahadb.MessageDatabase | main
+2025-09-05 13:42:23,003 | INFO  | Page File: C:\Users\beatr\OneDrive\Documentos\apache-activemq-6.1.7\bin\..\data\kahadb\db.data. Recovering pageFile free list due to prior unclean shutdown.. | org.apache.activemq.store.kahadb.disk.page.PageFile | KahaDB Index Free Page Recovery
+2025-09-05 13:42:23,010 | INFO  | KahaDB is version 7 | org.apache.activemq.store.kahadb.MessageDatabase | main
+2025-09-05 13:42:23,010 | INFO  | Page File: C:\Users\beatr\OneDrive\Documentos\apache-activemq-6.1.7\bin\..\data\kahadb\db.data. Recovered pageFile free list of size: 0 | org.apache.activemq.store.kahadb.disk.page.PageFile | KahaDB Index Free Page Recovery
+2025-09-05 13:42:23,197 | INFO  | Starting Temp Data Store | org.apache.activemq.broker.BrokerService | main
+2025-09-05 13:42:23,197 | INFO  | PListStore:[C:\Users\beatr\OneDrive\Documentos\apache-activemq-6.1.7\bin\..\data\localhost\tmp_storage] started | org.apache.activemq.store.kahadb.plist.PListStoreImpl | main
+2025-09-05 13:42:23,213 | INFO  | Starting Job Scheduler Store | org.apache.activemq.broker.BrokerService | main
+2025-09-05 13:42:23,213 | INFO  | Persistence Adapter successfully started | org.apache.activemq.broker.BrokerService | main
+2025-09-05 13:42:23,359 | INFO  | Apache ActiveMQ 6.1.7 (localhost, ID:DESKTOP-FTU1TL4-64605-1757090543213-0:1) is starting | org.apache.activemq.broker.BrokerService | main
+2025-09-05 13:42:23,452 | INFO  | Listening for connections at: tcp://DESKTOP-FTU1TL4:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-05 13:42:23,452 | INFO  | Connector openwire started | org.apache.activemq.broker.TransportConnector | main
+2025-09-05 13:42:23,452 | INFO  | Listening for connections at: amqp://DESKTOP-FTU1TL4:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-05 13:42:23,452 | INFO  | Connector amqp started | org.apache.activemq.broker.TransportConnector | main
+2025-09-05 13:42:23,452 | INFO  | Listening for connections at: stomp://DESKTOP-FTU1TL4:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-05 13:42:23,468 | INFO  | Connector stomp started | org.apache.activemq.broker.TransportConnector | main
+2025-09-05 13:42:23,468 | INFO  | Listening for connections at: mqtt://DESKTOP-FTU1TL4:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-05 13:42:23,468 | INFO  | Connector mqtt started | org.apache.activemq.broker.TransportConnector | main
+2025-09-05 13:42:23,468 | INFO  | Starting Jetty server | org.apache.activemq.transport.WebTransportServerSupport | main
+2025-09-05 13:42:23,515 | INFO  | Creating Jetty connector | org.apache.activemq.transport.WebTransportServerSupport | main
+2025-09-05 13:42:23,656 | WARN  | ServletContext@o.e.j.s.ServletContextHandler@2d64c100{/,null,STARTING} has uncovered HTTP methods for the following paths: [/] | org.eclipse.jetty.security.SecurityHandler | main
+2025-09-05 13:42:23,734 | INFO  | Listening for connections at ws://DESKTOP-FTU1TL4:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.ws.WSTransportServer | main
+2025-09-05 13:42:23,734 | INFO  | Connector ws started | org.apache.activemq.broker.TransportConnector | main
+2025-09-05 13:42:23,734 | INFO  | Apache ActiveMQ 6.1.7 (localhost, ID:DESKTOP-FTU1TL4-64605-1757090543213-0:1) started | org.apache.activemq.broker.BrokerService | main
+2025-09-05 13:42:23,734 | INFO  | For help or more information please see: http://activemq.apache.org | org.apache.activemq.broker.BrokerService | main
+2025-09-05 13:42:23,749 | WARN  | Store limit is 102400 mb (current store usage is 0 mb). The data directory: C:\Users\beatr\OneDrive\Documentos\apache-activemq-6.1.7\bin\..\data\kahadb only has 35250 mb of usable space. - resetting to maximum available disk space: 35250 mb | org.apache.activemq.broker.BrokerService | main
+2025-09-05 13:42:23,749 | WARN  | Temporary Store limit is 51200 mb (current store usage is 0 mb). The data directory: C:\Users\beatr\OneDrive\Documentos\apache-activemq-6.1.7\bin\..\data only has 35250 mb of usable space. - resetting to maximum available disk space: 35250 mb | org.apache.activemq.broker.BrokerService | main
+2025-09-05 13:42:24,767 | INFO  | ActiveMQ WebConsole available at http://127.0.0.1:8161/ | org.apache.activemq.web.WebConsoleStarter | main
+2025-09-05 13:42:24,767 | INFO  | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/ | org.apache.activemq.web.WebConsoleStarter | main
+2025-09-06 16:51:47,327 | INFO  | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\Users\beatr\OneDrive\Documentos\apache-activemq-6.1.7\bin\..\data\kahadb] | org.apache.activemq.broker.BrokerService | main
+2025-09-06 16:51:47,342 | INFO  | Starting Persistence Adapter: KahaDBPersistenceAdapter[C:\Users\beatr\OneDrive\Documentos\apache-activemq-6.1.7\bin\..\data\kahadb] | org.apache.activemq.broker.BrokerService | main
+2025-09-06 16:51:47,373 | INFO  | Starting KahaDBStore | org.apache.activemq.store.kahadb.KahaDBStore | main
+2025-09-06 16:51:47,373 | INFO  | Opening MessageDatabase | org.apache.activemq.store.kahadb.MessageDatabase | main
+2025-09-06 16:51:47,436 | INFO  | Page File: C:\Users\beatr\OneDrive\Documentos\apache-activemq-6.1.7\bin\..\data\kahadb\db.data. Recovering pageFile free list due to prior unclean shutdown.. | org.apache.activemq.store.kahadb.disk.page.PageFile | KahaDB Index Free Page Recovery
+2025-09-06 16:51:47,449 | INFO  | KahaDB is version 7 | org.apache.activemq.store.kahadb.MessageDatabase | main
+2025-09-06 16:51:47,449 | INFO  | Page File: C:\Users\beatr\OneDrive\Documentos\apache-activemq-6.1.7\bin\..\data\kahadb\db.data. Recovered pageFile free list of size: 0 | org.apache.activemq.store.kahadb.disk.page.PageFile | KahaDB Index Free Page Recovery
+2025-09-06 16:51:47,714 | INFO  | Starting Temp Data Store | org.apache.activemq.broker.BrokerService | main
+2025-09-06 16:51:47,714 | INFO  | PListStore:[C:\Users\beatr\OneDrive\Documentos\apache-activemq-6.1.7\bin\..\data\localhost\tmp_storage] started | org.apache.activemq.store.kahadb.plist.PListStoreImpl | main
+2025-09-06 16:51:47,714 | INFO  | Starting Job Scheduler Store | org.apache.activemq.broker.BrokerService | main
+2025-09-06 16:51:47,714 | INFO  | Persistence Adapter successfully started | org.apache.activemq.broker.BrokerService | main
+2025-09-06 16:51:47,894 | INFO  | Apache ActiveMQ 6.1.7 (localhost, ID:DESKTOP-FTU1TL4-57931-1757188307730-0:1) is starting | org.apache.activemq.broker.BrokerService | main
+2025-09-06 16:51:48,050 | INFO  | Listening for connections at: tcp://DESKTOP-FTU1TL4:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-06 16:51:48,050 | INFO  | Connector openwire started | org.apache.activemq.broker.TransportConnector | main
+2025-09-06 16:51:48,050 | INFO  | Listening for connections at: amqp://DESKTOP-FTU1TL4:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-06 16:51:48,050 | INFO  | Connector amqp started | org.apache.activemq.broker.TransportConnector | main
+2025-09-06 16:51:48,065 | INFO  | Listening for connections at: stomp://DESKTOP-FTU1TL4:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-06 16:51:48,065 | INFO  | Connector stomp started | org.apache.activemq.broker.TransportConnector | main
+2025-09-06 16:51:48,065 | INFO  | Listening for connections at: mqtt://DESKTOP-FTU1TL4:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-06 16:51:48,065 | INFO  | Connector mqtt started | org.apache.activemq.broker.TransportConnector | main
+2025-09-06 16:51:48,081 | INFO  | Starting Jetty server | org.apache.activemq.transport.WebTransportServerSupport | main
+2025-09-06 16:51:48,159 | INFO  | Creating Jetty connector | org.apache.activemq.transport.WebTransportServerSupport | main
+2025-09-06 16:51:48,347 | WARN  | ServletContext@o.e.j.s.ServletContextHandler@2d64c100{/,null,STARTING} has uncovered HTTP methods for the following paths: [/] | org.eclipse.jetty.security.SecurityHandler | main
+2025-09-06 16:51:48,440 | INFO  | Listening for connections at ws://DESKTOP-FTU1TL4:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.ws.WSTransportServer | main
+2025-09-06 16:51:48,440 | INFO  | Connector ws started | org.apache.activemq.broker.TransportConnector | main
+2025-09-06 16:51:48,440 | INFO  | Apache ActiveMQ 6.1.7 (localhost, ID:DESKTOP-FTU1TL4-57931-1757188307730-0:1) started | org.apache.activemq.broker.BrokerService | main
+2025-09-06 16:51:48,440 | INFO  | For help or more information please see: http://activemq.apache.org | org.apache.activemq.broker.BrokerService | main
+2025-09-06 16:51:48,456 | WARN  | Store limit is 102400 mb (current store usage is 0 mb). The data directory: C:\Users\beatr\OneDrive\Documentos\apache-activemq-6.1.7\bin\..\data\kahadb only has 35247 mb of usable space. - resetting to maximum available disk space: 35247 mb | org.apache.activemq.broker.BrokerService | main
+2025-09-06 16:51:48,456 | WARN  | Temporary Store limit is 51200 mb (current store usage is 0 mb). The data directory: C:\Users\beatr\OneDrive\Documentos\apache-activemq-6.1.7\bin\..\data only has 35247 mb of usable space. - resetting to maximum available disk space: 35247 mb | org.apache.activemq.broker.BrokerService | main
+2025-09-06 16:51:49,752 | INFO  | ActiveMQ WebConsole available at http://127.0.0.1:8161/ | org.apache.activemq.web.WebConsoleStarter | main
+2025-09-06 16:51:49,752 | INFO  | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/ | org.apache.activemq.web.WebConsoleStarter | main
+2025-09-11 09:53:35,887 | INFO  | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\Users\beatr\OneDrive\Área de Trabalho\BeatrizLucas\apache-activemq-6.1.7\bin\..\data\kahadb] | org.apache.activemq.broker.BrokerService | main
+2025-09-11 09:53:35,887 | INFO  | Starting Persistence Adapter: KahaDBPersistenceAdapter[C:\Users\beatr\OneDrive\Área de Trabalho\BeatrizLucas\apache-activemq-6.1.7\bin\..\data\kahadb] | org.apache.activemq.broker.BrokerService | main
+2025-09-11 09:53:35,902 | INFO  | Starting KahaDBStore | org.apache.activemq.store.kahadb.KahaDBStore | main
+2025-09-11 09:53:35,902 | INFO  | Opening MessageDatabase | org.apache.activemq.store.kahadb.MessageDatabase | main
+2025-09-11 09:53:35,964 | INFO  | Page File: C:\Users\beatr\OneDrive\Área de Trabalho\BeatrizLucas\apache-activemq-6.1.7\bin\..\data\kahadb\db.data. Recovering pageFile free list due to prior unclean shutdown.. | org.apache.activemq.store.kahadb.disk.page.PageFile | KahaDB Index Free Page Recovery
+2025-09-11 09:53:35,974 | INFO  | KahaDB is version 7 | org.apache.activemq.store.kahadb.MessageDatabase | main
+2025-09-11 09:53:35,974 | INFO  | Page File: C:\Users\beatr\OneDrive\Área de Trabalho\BeatrizLucas\apache-activemq-6.1.7\bin\..\data\kahadb\db.data. Recovered pageFile free list of size: 0 | org.apache.activemq.store.kahadb.disk.page.PageFile | KahaDB Index Free Page Recovery
+2025-09-11 09:53:36,184 | INFO  | Starting Temp Data Store | org.apache.activemq.broker.BrokerService | main
+2025-09-11 09:53:36,184 | INFO  | PListStore:[C:\Users\beatr\OneDrive\Área de Trabalho\BeatrizLucas\apache-activemq-6.1.7\bin\..\data\localhost\tmp_storage] started | org.apache.activemq.store.kahadb.plist.PListStoreImpl | main
+2025-09-11 09:53:36,184 | INFO  | Starting Job Scheduler Store | org.apache.activemq.broker.BrokerService | main
+2025-09-11 09:53:36,200 | INFO  | Persistence Adapter successfully started | org.apache.activemq.broker.BrokerService | main
+2025-09-11 09:53:36,354 | INFO  | Apache ActiveMQ 6.1.7 (localhost, ID:DESKTOP-FTU1TL4-51898-1757595216215-0:1) is starting | org.apache.activemq.broker.BrokerService | main
+2025-09-11 09:53:36,488 | INFO  | Listening for connections at: tcp://DESKTOP-FTU1TL4:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-11 09:53:36,489 | INFO  | Connector openwire started | org.apache.activemq.broker.TransportConnector | main
+2025-09-11 09:53:36,498 | INFO  | Listening for connections at: amqp://DESKTOP-FTU1TL4:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-11 09:53:36,500 | INFO  | Connector amqp started | org.apache.activemq.broker.TransportConnector | main
+2025-09-11 09:53:36,505 | INFO  | Listening for connections at: stomp://DESKTOP-FTU1TL4:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-11 09:53:36,508 | INFO  | Connector stomp started | org.apache.activemq.broker.TransportConnector | main
+2025-09-11 09:53:36,514 | INFO  | Listening for connections at: mqtt://DESKTOP-FTU1TL4:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-11 09:53:36,515 | INFO  | Connector mqtt started | org.apache.activemq.broker.TransportConnector | main
+2025-09-11 09:53:36,527 | INFO  | Starting Jetty server | org.apache.activemq.transport.WebTransportServerSupport | main
+2025-09-11 09:53:36,594 | INFO  | Creating Jetty connector | org.apache.activemq.transport.WebTransportServerSupport | main
+2025-09-11 09:53:36,735 | WARN  | ServletContext@o.e.j.s.ServletContextHandler@2d64c100{/,null,STARTING} has uncovered HTTP methods for the following paths: [/] | org.eclipse.jetty.security.SecurityHandler | main
+2025-09-11 09:53:36,811 | INFO  | Listening for connections at ws://DESKTOP-FTU1TL4:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.ws.WSTransportServer | main
+2025-09-11 09:53:36,811 | INFO  | Connector ws started | org.apache.activemq.broker.TransportConnector | main
+2025-09-11 09:53:36,812 | INFO  | Apache ActiveMQ 6.1.7 (localhost, ID:DESKTOP-FTU1TL4-51898-1757595216215-0:1) started | org.apache.activemq.broker.BrokerService | main
+2025-09-11 09:53:36,813 | INFO  | For help or more information please see: http://activemq.apache.org | org.apache.activemq.broker.BrokerService | main
+2025-09-11 09:53:36,821 | WARN  | Store limit is 102400 mb (current store usage is 0 mb). The data directory: C:\Users\beatr\OneDrive\Área de Trabalho\BeatrizLucas\apache-activemq-6.1.7\bin\..\data\kahadb only has 27478 mb of usable space. - resetting to maximum available disk space: 27478 mb | org.apache.activemq.broker.BrokerService | main
+2025-09-11 09:53:36,826 | WARN  | Temporary Store limit is 51200 mb (current store usage is 0 mb). The data directory: C:\Users\beatr\OneDrive\Área de Trabalho\BeatrizLucas\apache-activemq-6.1.7\bin\..\data only has 27477 mb of usable space. - resetting to maximum available disk space: 27477 mb | org.apache.activemq.broker.BrokerService | main
+2025-09-11 09:53:37,881 | INFO  | ActiveMQ WebConsole available at http://127.0.0.1:8161/ | org.apache.activemq.web.WebConsoleStarter | main
+2025-09-11 09:53:37,881 | INFO  | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/ | org.apache.activemq.web.WebConsoleStarter | main
+2025-09-11 10:03:14,021 | INFO  | Apache ActiveMQ 6.1.7 (localhost, ID:DESKTOP-FTU1TL4-51898-1757595216215-0:1) is shutting down | org.apache.activemq.broker.BrokerService | Thread-30
+2025-09-11 10:03:14,022 | INFO  | Connector openwire stopped | org.apache.activemq.broker.TransportConnector | Thread-30
+2025-09-11 10:03:14,022 | INFO  | Connector amqp stopped | org.apache.activemq.broker.TransportConnector | Thread-30
+2025-09-11 10:03:14,022 | INFO  | Connector stomp stopped | org.apache.activemq.broker.TransportConnector | Thread-30
+2025-09-11 10:03:14,022 | INFO  | Connector mqtt stopped | org.apache.activemq.broker.TransportConnector | Thread-30
+2025-09-11 10:03:14,037 | INFO  | Connector ws stopped | org.apache.activemq.broker.TransportConnector | Thread-30
+2025-09-11 10:03:14,037 | INFO  | PListStore:[C:\Users\beatr\OneDrive\Área de Trabalho\BeatrizLucas\apache-activemq-6.1.7\bin\..\data\localhost\tmp_storage] stopped | org.apache.activemq.store.kahadb.plist.PListStoreImpl | Thread-30
+2025-09-11 10:03:14,037 | INFO  | Stopping async queue tasks | org.apache.activemq.store.kahadb.KahaDBStore | Thread-30
+2025-09-11 10:03:14,037 | INFO  | Stopping async topic tasks | org.apache.activemq.store.kahadb.KahaDBStore | Thread-30
+2025-09-11 10:03:14,037 | INFO  | Stopped KahaDB | org.apache.activemq.store.kahadb.KahaDBStore | Thread-30
+2025-09-11 10:03:14,053 | INFO  | Apache ActiveMQ 6.1.7 (localhost, ID:DESKTOP-FTU1TL4-51898-1757595216215-0:1) uptime 9 minutes | org.apache.activemq.broker.BrokerService | Thread-30
+2025-09-11 10:03:14,053 | INFO  | Apache ActiveMQ 6.1.7 (localhost, ID:DESKTOP-FTU1TL4-51898-1757595216215-0:1) is shutdown | org.apache.activemq.broker.BrokerService | Thread-30
+2025-09-11 10:03:35,991 | INFO  | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\Users\beatr\OneDrive\Área de Trabalho\BeatrizLucas\apache-activemq-6.1.7\bin\..\data\kahadb] | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:03:36,007 | INFO  | Starting Persistence Adapter: KahaDBPersistenceAdapter[C:\Users\beatr\OneDrive\Área de Trabalho\BeatrizLucas\apache-activemq-6.1.7\bin\..\data\kahadb] | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:03:36,022 | INFO  | Starting KahaDBStore | org.apache.activemq.store.kahadb.KahaDBStore | main
+2025-09-11 10:03:36,022 | INFO  | Opening MessageDatabase | org.apache.activemq.store.kahadb.MessageDatabase | main
+2025-09-11 10:03:36,069 | INFO  | KahaDB is version 7 | org.apache.activemq.store.kahadb.MessageDatabase | main
+2025-09-11 10:03:36,241 | INFO  | Starting Temp Data Store | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:03:36,241 | INFO  | PListStore:[C:\Users\beatr\OneDrive\Área de Trabalho\BeatrizLucas\apache-activemq-6.1.7\bin\..\data\localhost\tmp_storage] started | org.apache.activemq.store.kahadb.plist.PListStoreImpl | main
+2025-09-11 10:03:36,241 | INFO  | Starting Job Scheduler Store | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:03:36,241 | INFO  | Persistence Adapter successfully started | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:03:36,386 | INFO  | Apache ActiveMQ 6.1.7 (localhost, ID:DESKTOP-FTU1TL4-52686-1757595816257-0:1) is starting | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:03:36,511 | INFO  | Listening for connections at: tcp://DESKTOP-FTU1TL4:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-11 10:03:36,511 | INFO  | Connector openwire started | org.apache.activemq.broker.TransportConnector | main
+2025-09-11 10:03:36,511 | INFO  | Listening for connections at: amqp://DESKTOP-FTU1TL4:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-11 10:03:36,511 | INFO  | Connector amqp started | org.apache.activemq.broker.TransportConnector | main
+2025-09-11 10:03:36,527 | INFO  | Listening for connections at: stomp://DESKTOP-FTU1TL4:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-11 10:03:36,527 | INFO  | Connector stomp started | org.apache.activemq.broker.TransportConnector | main
+2025-09-11 10:03:36,527 | INFO  | Listening for connections at: mqtt://DESKTOP-FTU1TL4:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-11 10:03:36,527 | INFO  | Connector mqtt started | org.apache.activemq.broker.TransportConnector | main
+2025-09-11 10:03:36,527 | INFO  | Starting Jetty server | org.apache.activemq.transport.WebTransportServerSupport | main
+2025-09-11 10:03:36,683 | INFO  | Creating Jetty connector | org.apache.activemq.transport.WebTransportServerSupport | main
+2025-09-11 10:03:36,819 | WARN  | ServletContext@o.e.j.s.ServletContextHandler@1b495d4{/,null,STARTING} has uncovered HTTP methods for the following paths: [/] | org.eclipse.jetty.security.SecurityHandler | main
+2025-09-11 10:03:36,890 | INFO  | Listening for connections at ws://DESKTOP-FTU1TL4:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.ws.WSTransportServer | main
+2025-09-11 10:03:36,891 | INFO  | Connector ws started | org.apache.activemq.broker.TransportConnector | main
+2025-09-11 10:03:36,891 | INFO  | Apache ActiveMQ 6.1.7 (localhost, ID:DESKTOP-FTU1TL4-52686-1757595816257-0:1) started | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:03:36,891 | INFO  | For help or more information please see: http://activemq.apache.org | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:03:36,901 | WARN  | Store limit is 102400 mb (current store usage is 0 mb). The data directory: C:\Users\beatr\OneDrive\Área de Trabalho\BeatrizLucas\apache-activemq-6.1.7\bin\..\data\kahadb only has 28226 mb of usable space. - resetting to maximum available disk space: 28226 mb | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:03:36,901 | WARN  | Temporary Store limit is 51200 mb (current store usage is 0 mb). The data directory: C:\Users\beatr\OneDrive\Área de Trabalho\BeatrizLucas\apache-activemq-6.1.7\bin\..\data only has 28225 mb of usable space. - resetting to maximum available disk space: 28225 mb | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:03:37,965 | INFO  | ActiveMQ WebConsole available at http://127.0.0.1:8161/ | org.apache.activemq.web.WebConsoleStarter | main
+2025-09-11 10:03:37,965 | INFO  | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/ | org.apache.activemq.web.WebConsoleStarter | main
+2025-09-11 10:11:11,542 | INFO  | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\Users\beatr\OneDrive\Área de Trabalho\BeatrizLucas\apache-activemq-6.1.7\bin\..\data\kahadb] | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:11:11,542 | INFO  | Starting Persistence Adapter: KahaDBPersistenceAdapter[C:\Users\beatr\OneDrive\Área de Trabalho\BeatrizLucas\apache-activemq-6.1.7\bin\..\data\kahadb] | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:11:11,586 | INFO  | Starting KahaDBStore | org.apache.activemq.store.kahadb.KahaDBStore | main
+2025-09-11 10:11:11,586 | INFO  | Opening MessageDatabase | org.apache.activemq.store.kahadb.MessageDatabase | main
+2025-09-11 10:11:11,683 | INFO  | Page File: C:\Users\beatr\OneDrive\Área de Trabalho\BeatrizLucas\apache-activemq-6.1.7\bin\..\data\kahadb\db.data. Recovering pageFile free list due to prior unclean shutdown.. | org.apache.activemq.store.kahadb.disk.page.PageFile | KahaDB Index Free Page Recovery
+2025-09-11 10:11:11,697 | INFO  | KahaDB is version 7 | org.apache.activemq.store.kahadb.MessageDatabase | main
+2025-09-11 10:11:11,709 | INFO  | Page File: C:\Users\beatr\OneDrive\Área de Trabalho\BeatrizLucas\apache-activemq-6.1.7\bin\..\data\kahadb\db.data. Recovered pageFile free list of size: 0 | org.apache.activemq.store.kahadb.disk.page.PageFile | KahaDB Index Free Page Recovery
+2025-09-11 10:11:12,055 | INFO  | Starting Temp Data Store | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:11:12,059 | INFO  | PListStore:[C:\Users\beatr\OneDrive\Área de Trabalho\BeatrizLucas\apache-activemq-6.1.7\bin\..\data\localhost\tmp_storage] started | org.apache.activemq.store.kahadb.plist.PListStoreImpl | main
+2025-09-11 10:11:12,063 | INFO  | Starting Job Scheduler Store | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:11:12,063 | INFO  | Persistence Adapter successfully started | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:11:12,230 | INFO  | Apache ActiveMQ 6.1.7 (localhost, ID:DESKTOP-FTU1TL4-53616-1757596272079-0:1) is starting | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:11:12,419 | INFO  | Listening for connections at: tcp://DESKTOP-FTU1TL4:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-11 10:11:12,423 | INFO  | Connector openwire started | org.apache.activemq.broker.TransportConnector | main
+2025-09-11 10:11:12,431 | INFO  | Listening for connections at: amqp://DESKTOP-FTU1TL4:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-11 10:11:12,431 | INFO  | Connector amqp started | org.apache.activemq.broker.TransportConnector | main
+2025-09-11 10:11:12,436 | INFO  | Listening for connections at: stomp://DESKTOP-FTU1TL4:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-11 10:11:12,436 | INFO  | Connector stomp started | org.apache.activemq.broker.TransportConnector | main
+2025-09-11 10:11:12,451 | INFO  | Listening for connections at: mqtt://DESKTOP-FTU1TL4:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-11 10:11:12,451 | INFO  | Connector mqtt started | org.apache.activemq.broker.TransportConnector | main
+2025-09-11 10:11:12,451 | INFO  | Starting Jetty server | org.apache.activemq.transport.WebTransportServerSupport | main
+2025-09-11 10:11:12,529 | INFO  | Creating Jetty connector | org.apache.activemq.transport.WebTransportServerSupport | main
+2025-09-11 10:11:12,813 | WARN  | ServletContext@o.e.j.s.ServletContextHandler@474821de{/,null,STARTING} has uncovered HTTP methods for the following paths: [/] | org.eclipse.jetty.security.SecurityHandler | main
+2025-09-11 10:11:12,875 | INFO  | Listening for connections at ws://DESKTOP-FTU1TL4:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.ws.WSTransportServer | main
+2025-09-11 10:11:12,875 | INFO  | Connector ws started | org.apache.activemq.broker.TransportConnector | main
+2025-09-11 10:11:12,891 | INFO  | Apache ActiveMQ 6.1.7 (localhost, ID:DESKTOP-FTU1TL4-53616-1757596272079-0:1) started | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:11:12,891 | INFO  | For help or more information please see: http://activemq.apache.org | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:11:12,891 | WARN  | Store limit is 102400 mb (current store usage is 0 mb). The data directory: C:\Users\beatr\OneDrive\Área de Trabalho\BeatrizLucas\apache-activemq-6.1.7\bin\..\data\kahadb only has 28221 mb of usable space. - resetting to maximum available disk space: 28221 mb | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:11:12,907 | WARN  | Temporary Store limit is 51200 mb (current store usage is 0 mb). The data directory: C:\Users\beatr\OneDrive\Área de Trabalho\BeatrizLucas\apache-activemq-6.1.7\bin\..\data only has 28220 mb of usable space. - resetting to maximum available disk space: 28220 mb | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:11:14,353 | INFO  | ActiveMQ WebConsole available at http://127.0.0.1:8161/ | org.apache.activemq.web.WebConsoleStarter | main
+2025-09-11 10:11:14,353 | INFO  | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/ | org.apache.activemq.web.WebConsoleStarter | main
+2025-09-11 10:30:56,231 | INFO  | Using Persistence Adapter: KahaDBPersistenceAdapter[C:\Users\beatr\OneDrive\Área de Trabalho\BeatrizLucas\apache-activemq-6.1.7\bin\..\data\kahadb] | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:30:56,231 | INFO  | Starting Persistence Adapter: KahaDBPersistenceAdapter[C:\Users\beatr\OneDrive\Área de Trabalho\BeatrizLucas\apache-activemq-6.1.7\bin\..\data\kahadb] | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:30:56,246 | INFO  | Starting KahaDBStore | org.apache.activemq.store.kahadb.KahaDBStore | main
+2025-09-11 10:30:56,246 | INFO  | Opening MessageDatabase | org.apache.activemq.store.kahadb.MessageDatabase | main
+2025-09-11 10:30:56,293 | INFO  | Page File: C:\Users\beatr\OneDrive\Área de Trabalho\BeatrizLucas\apache-activemq-6.1.7\bin\..\data\kahadb\db.data. Recovering pageFile free list due to prior unclean shutdown.. | org.apache.activemq.store.kahadb.disk.page.PageFile | KahaDB Index Free Page Recovery
+2025-09-11 10:30:56,306 | INFO  | KahaDB is version 7 | org.apache.activemq.store.kahadb.MessageDatabase | main
+2025-09-11 10:30:56,306 | INFO  | Page File: C:\Users\beatr\OneDrive\Área de Trabalho\BeatrizLucas\apache-activemq-6.1.7\bin\..\data\kahadb\db.data. Recovered pageFile free list of size: 0 | org.apache.activemq.store.kahadb.disk.page.PageFile | KahaDB Index Free Page Recovery
+2025-09-11 10:30:56,611 | INFO  | Starting Temp Data Store | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:30:56,623 | INFO  | PListStore:[C:\Users\beatr\OneDrive\Área de Trabalho\BeatrizLucas\apache-activemq-6.1.7\bin\..\data\localhost\tmp_storage] started | org.apache.activemq.store.kahadb.plist.PListStoreImpl | main
+2025-09-11 10:30:56,631 | INFO  | Starting Job Scheduler Store | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:30:56,640 | INFO  | Persistence Adapter successfully started | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:30:56,882 | INFO  | Apache ActiveMQ 6.1.7 (localhost, ID:DESKTOP-FTU1TL4-61720-1757597456671-0:1) is starting | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:30:57,156 | INFO  | Listening for connections at: tcp://DESKTOP-FTU1TL4:61616?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-11 10:30:57,163 | INFO  | Connector openwire started | org.apache.activemq.broker.TransportConnector | main
+2025-09-11 10:30:57,172 | INFO  | Listening for connections at: amqp://DESKTOP-FTU1TL4:5672?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-11 10:30:57,173 | INFO  | Connector amqp started | org.apache.activemq.broker.TransportConnector | main
+2025-09-11 10:30:57,194 | INFO  | Listening for connections at: stomp://DESKTOP-FTU1TL4:61613?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-11 10:30:57,204 | INFO  | Connector stomp started | org.apache.activemq.broker.TransportConnector | main
+2025-09-11 10:30:57,220 | INFO  | Listening for connections at: mqtt://DESKTOP-FTU1TL4:1883?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.TransportServerThreadSupport | main
+2025-09-11 10:30:57,221 | INFO  | Connector mqtt started | org.apache.activemq.broker.TransportConnector | main
+2025-09-11 10:30:57,232 | INFO  | Starting Jetty server | org.apache.activemq.transport.WebTransportServerSupport | main
+2025-09-11 10:30:57,288 | INFO  | Creating Jetty connector | org.apache.activemq.transport.WebTransportServerSupport | main
+2025-09-11 10:30:57,430 | WARN  | ServletContext@o.e.j.s.ServletContextHandler@47d023b7{/,null,STARTING} has uncovered HTTP methods for the following paths: [/] | org.eclipse.jetty.security.SecurityHandler | main
+2025-09-11 10:30:57,489 | INFO  | Listening for connections at ws://DESKTOP-FTU1TL4:61614?maximumConnections=1000&wireFormat.maxFrameSize=104857600 | org.apache.activemq.transport.ws.WSTransportServer | main
+2025-09-11 10:30:57,489 | INFO  | Connector ws started | org.apache.activemq.broker.TransportConnector | main
+2025-09-11 10:30:57,489 | INFO  | Apache ActiveMQ 6.1.7 (localhost, ID:DESKTOP-FTU1TL4-61720-1757597456671-0:1) started | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:30:57,490 | INFO  | For help or more information please see: http://activemq.apache.org | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:30:57,498 | WARN  | Store limit is 102400 mb (current store usage is 0 mb). The data directory: C:\Users\beatr\OneDrive\Área de Trabalho\BeatrizLucas\apache-activemq-6.1.7\bin\..\data\kahadb only has 28168 mb of usable space. - resetting to maximum available disk space: 28168 mb | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:30:57,502 | WARN  | Temporary Store limit is 51200 mb (current store usage is 0 mb). The data directory: C:\Users\beatr\OneDrive\Área de Trabalho\BeatrizLucas\apache-activemq-6.1.7\bin\..\data only has 28168 mb of usable space. - resetting to maximum available disk space: 28168 mb | org.apache.activemq.broker.BrokerService | main
+2025-09-11 10:30:58,529 | INFO  | ActiveMQ WebConsole available at http://127.0.0.1:8161/ | org.apache.activemq.web.WebConsoleStarter | main
+2025-09-11 10:30:58,529 | INFO  | ActiveMQ Jolokia REST API available at http://127.0.0.1:8161/api/jolokia/ | org.apache.activemq.web.WebConsoleStarter | main
