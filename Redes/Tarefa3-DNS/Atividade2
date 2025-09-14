@@ -1,0 +1,26 @@
+ATIVIDADE 2
+
+I. A consulta DNS enviada é do tipo NS (Name Server), ou seja, está pedindo informações sobre 
+os servidores de nomes autoritativos para o domínio mit.edu.
+
+A mensagem de consulta não contém nenhuma resposta, pois o campo "Answer RRs" está com valor 0.
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+J. A resposta DNS fornece os seguintes servidores de nome para o domínio mit.edu:
+
+    asia1.akam.net
+    usw2.akam.net
+    ns1-173.akam.net
+    asia2.akam.net
+    ns1-37.akam.net
+    use5.akam.net
+    eur5.akam.net
+    use2.akam.net
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+K. Não, a mensagem de resposta não fornece os endereços IP dos servidores de nome. Apenas
+informa os nomes dos servidores, mas sem incluir os registros A (IPv4) ou AAAA (IPv6).
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
